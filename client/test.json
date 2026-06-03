@@ -1,0 +1,4994 @@
+{
+    "questions": [
+    {
+      "savol": "O‘quv topshiriqlarini jamoada, kichik guruhlarda yoki juftlikda birgalikda, o‘zaro hamkorlikda bajarish qanday ta’limning asosiy g‘oyasi sanaladi",
+      "variantlar": {
+        "A": "hamkorlik ta’limining",
+        "B": "interfaol ta’limning",
+        "C": "muammoli ta’lim",
+        "D": "Jamoaviy ta’lim"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "O‘quv jarayonida qo‘llaniladigan modellar necha turga bo‘linadi?",
+      "variantlar": {
+        "A": "5",
+        "B": "3",
+        "C": "6",
+        "D": "2"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Pedagogda ta’lim jarayoniga innovatsion yondashuvni qaror toptirish necha bosqichda kechadi?",
+      "variantlar": {
+        "A": "4",
+        "B": "6",
+        "C": "3",
+        "D": "5"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabalarda ijodiy izlanish, kichik tadqiqotlarni amalga oshirish, muayyan farazlarni ilgari surish, natijalarni asoslash, ma’lum xulosalarga kelish kabi ko‘nikma va malakalarni shakllantirishga xizmat qiladigan ta’lim qanday ta’lim sanaladi?",
+      "variantlar": {
+        "A": "muammoli ta’lim",
+        "B": "hamkorlik ta’limi",
+        "C": "interfaol ta’limning",
+        "D": "Individual ta’lim"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Loyihalashtirilayotgan ob’ektlarning kattalashtirilgan yoki kichiklashtirilgan nusxalari o‘quv jarayonida qo‘llaniladigan qanday modellar turiga kiradi",
+      "variantlar": {
+        "A": "tajriba modellari turiga",
+        "B": "o‘yin modellari turiga",
+        "C": "O‘qish modellari",
+        "D": "Xarakat modellari"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Aniq reja, maqsad asosida uning natijalanishini kafolatlagan holda pedagogik faoliyat mazmunini ishlab chiqishga qaratilgan harakat mahsuli nima?",
+      "variantlar": {
+        "A": "loyiha",
+        "B": "ssenariy",
+        "C": "reja",
+        "D": "maksad"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabaning ma’lum topshiriqlarni bajarish (masalani echish, savolga javob topish) jarayonida yuzaga kelgan ziddiyatni anglashi bilan bog‘liq ruhiy holati ... hisoblanadi",
+      "variantlar": {
+        "A": "muammoli vaziyat",
+        "B": "qulay vaziyat",
+        "C": "Aniq vaziyat",
+        "D": "Noaniq vaziyat"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabalarga muayyan mavzular bo‘yicha o‘z bilimlari darajasini baholay olish imkonini beradigan grafik organayzer qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Bilaman. Bilishni xohlayman. Bilib oldim” (BBB)",
+        "B": "“Klaster”",
+        "C": "Aqliy xujum",
+        "D": "Venn diagrammasi"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Pedagogik (ta’lim va tarbiya jarayonni bajaruvchi yoki ma’lum ob’ektga texnik xizmat ko‘rsatuvchi pedagoglarga taqdim etiladigan barcha zarur ma’lumotlar, ko‘rsatmalarni o‘z ichiga olgan hujjat qanday nomlandi?",
+      "variantlar": {
+        "A": "texnologik xarita",
+        "B": "texnologik pasport",
+        "C": "Texnologik guvoxnoma",
+        "D": "Texnologik yuriqnoma"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "O‘quv jarayonida talabalarning jamoada, kichik guruh va juftlikda bilimlarni birgalikda o‘zlashtirishlari, o‘zaro rivojlanishlari, shuningdek, “pedagog-talaba(lar)” munosabatining hamkorlikda tashkil etilishini ta’minlovchi ta’limiy xarakterdagi texnologiyalar qanday nomlanadi?",
+      "variantlar": {
+        "A": "hamkorlik ta’limi texnologiyalari",
+        "B": "loyiha ta’limi texnologiyalari",
+        "C": "Muammoli ta’lim texnologiyalari",
+        "D": "Interfaol ta’lim texnologiyalari"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "“Innovatsion ta’lim” tushunchasi dastlab qaerda asoslangan?",
+      "variantlar": {
+        "A": "1979 yilda Rimda",
+        "B": "1995 yilda Moskvada",
+        "C": "1980 yilda AKSH",
+        "D": "1966 yilda Italiya"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Muammoning asosiy to‘rt jihatini yoritishga xizmat qilib, unga ko‘ra talabalar mavzuning mazmuniga mos muammolarni atroflicha o‘rganish orqali mohiyatini yoritish, ularni keltirib chiqaruvchi omillarni izlash, hal qilish imkoniyatlariga ega bo‘ladigan strategiya qanday nomlanadi?",
+      "variantlar": {
+        "A": "“SWOT-tahlil”",
+        "B": "“Mantiqiy chalkash zanjir”",
+        "C": "Arjurli arra",
+        "D": "Baliq skeleti"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Kichik tadqiqotlarni olib borish; fan bo‘yicha tashkil etiladigan musobaqada ishtirok etish; fan olimpiadalariga tayyorlanish; hamkorlikda loyihalar tayyorlash; ijodiy hamkorlikda ilmiy maqolalar chop etish; ijodiy hamkorlikda o‘quv manbalarini yaratish. Ular qanday hamkorlikni ifodalaydi?",
+      "variantlar": {
+        "A": "pedagog-talaba hamkorligi",
+        "B": "talaba-talaba hamkorligi",
+        "C": "Pedagog raxbar xamkorligi",
+        "D": "Talaba ota ona xamkorligi"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Asos, unga birikkan to‘qqizta “gulbarg” (kvadrat, to‘rtburchak yoki aylanalar)larni o‘z ichiga olib, asosiy muammo va uning mazmunini yoritishga imkon beradigan xususiy masalalarning hal etilishini ta’minlovchi texnologiya (interfaol meto~ qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Nilufar guli”",
+        "B": "”Venn diagrammasi",
+        "C": "BBB",
+        "D": "T-jadval"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Ta’lim innovatsiyalarini pedagogik jarayonga tatbiq etish necha bosqichda kechadi?",
+      "variantlar": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Qanday holat hodisa, jarayon yoki tizimning umumiy mohiyatini to‘la yorituvchi modelni yaratishni ifodalaydi?",
+      "variantlar": {
+        "A": "modellashtirish",
+        "B": "loyixalashtirish",
+        "C": "tizimlashtirish",
+        "D": "konstruktorlashtiris"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabalarning bilim, ko‘nikma, malaka va muayyan axloqiy sifatlarni o‘zlashtirish yo‘lidagi o‘zaro harakatlarini tashkil etishga asoslanuvchi ta’lim qanday nomlanadi",
+      "variantlar": {
+        "A": "interfaol ta’lim",
+        "B": "rivojlantiruvchi ta’lim",
+        "C": "Masofaviy ta’lim",
+        "D": "Innovatsion ta’lim"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Faoliyat yo‘nalishiga ko‘ra ta’lim innovatsiyalari qanday turlarga bo‘linadi?",
+      "variantlar": {
+        "A": "pedagogik jarayonda yoki ta’lim tizimini boshqarishda qo‘llaniladigan innovatsiyalar",
+        "B": "jamoa tomonidan bevosita yaratilgan yoki o‘zlashtirilgan innovatsiyalar",
+        "C": "Tarmok modul innovatsiyalari",
+        "D": "Radikalli,modifikatsiyalangan innovatsiyalar"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabalarning o‘quv loyihaviy faoliyati necha bosqichda tashkil etiladi?",
+      "variantlar": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "6"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Muayyan tizimning ichki tuzilishini o‘zgartirishga qaratilgan faoliyat qanday nomlanadi?",
+      "variantlar": {
+        "A": "innovatsiya",
+        "B": "gravitatsiya",
+        "C": "evrika",
+        "D": "intuvitsiya"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabalarni mavzu xususida keng va har tomonlama fikr yuritish, o‘z tasavvurlari, g‘oyalaridan ijobiy foydalanishga doir ko‘nikma, malakalarni hosil qilishga rag‘batlantirib, mavzu doirasida imkon qadar ko‘p muqobil g‘oyalarning yig‘ilishini ta’minlovchi strategiya qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Aqliy hujum”",
+        "B": "“Nilufar guli”",
+        "C": "Venn diagrammasi",
+        "D": "Baliq skeleti"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Maqola, referat, ma’ruza, keys va boshqalar qanday loyihalarning natijasi sanaladi?",
+      "variantlar": {
+        "A": "axborotli loyihalarning",
+        "B": "tadqiqot loyihalarining",
+        "C": "Ijodiy loyihalarining",
+        "D": "amaliy loyihalarining"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Ular muammoni hal qilish bosqichlari – bu ...",
+      "variantlar": {
+        "A": "isbotlash; tekshirish; asoslash",
+        "B": "isbotlash; tekshirish",
+        "C": "Taxlil qilish,umumlashtirish, asoslash",
+        "D": "Tekshirish, xulosalash , umumlashtirish"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabalarni muammoli vaziyatga to‘qnash kelishini ta’minlash asosida ularning bilish faoliyatini faollashtirishga asoslanadigan yo‘l qanay nomlanadi",
+      "variantlar": {
+        "A": "muammoli vaziyat metodi",
+        "B": "muammoli ma’ruza metodi",
+        "C": "muammoli vazifa metodi",
+        "D": "muammoli oyin metodi"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Qanday holat talabalarning bilim, ko‘nikma, malaka va muayyan axloqiy sifatlarni o‘zlashtirish yo‘lida birgalikda, o‘zaro hamkorlikka asoslangan harakatni tashkil etish layoqatiga egaliklarini ifodalaydi?",
+      "variantlar": {
+        "A": "interfaollik",
+        "B": "ijtimoiy faollik",
+        "C": "giperfaollik",
+        "D": "Ozaro inoqlik"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Ta’lim jarayoni “O‘quvchi – o‘quvchi (juftlikda ishlash)”, “O‘quvchi – o‘quvchilar guruhi (guruh yoki kichik guruhda ishlash)”, “O‘quvchi – o‘quvchilar jamoasi (guruh jamoasida ishlash)”, “O‘quvchi – axborot-kommunikatsion texnologiyalar” kabi tizimlarga muvofiq tashkil etiladigan ta’lim qanday nomlanadi?",
+      "variantlar": {
+        "A": "interfaol ta’lim",
+        "B": "rivojlantiruvchi ta’lim",
+        "C": "Masofaviy ta’lim",
+        "D": "Onlayin ta’lim"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Yangi ijtimoiy talablarning an’anaviy me’yorlarga mos kelmasligi yoki yangi g‘oyalarning eski g‘oyalarni inkor etishi natijasida vujudga keladigan majmuali muammolarni echishga qaratilgan faoliyat qanday nomlanadi?",
+      "variantlar": {
+        "A": "innovatsion faoliyat",
+        "B": "ijtimoiy faoliyat",
+        "C": "Aqliy faoliyat",
+        "D": "Ijodiy faoliyat"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Boshlang‘ich ma’lumotlarga asoslanib, kutiladigan natijani taxmin qilish, bashoratlash, rejalashtirish orqali faoliyat yoki jarayon mazmunini ishlab chiqishga qaratilgan amaliy harakat qanday nomlanadi?",
+      "variantlar": {
+        "A": "loyihalash",
+        "B": "modellashtirish",
+        "C": "taqqoslash",
+        "D": "sintezlash"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "S.L.Rubinshteynning “Tafakkur muammoli vaziyatdan boshlanadi” degan g‘oyasi qanday ta’limning psixologik asosi sifatida qabul qilingan?",
+      "variantlar": {
+        "A": "muammoli ta’limning",
+        "B": "tabaqalashtirilgan ta’limning",
+        "C": "hamkorlik ta’limi",
+        "D": "interfaol ta’lim"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Juftlik va kichik guruh a’zolarining o‘zaro birligi; juftlik va kichik guruhda har bir a’zoning shaxsiy va guruh muvaffaqiyati uchun javobgarligi; kichik guruhda hamkorlikka asoslangan o‘quv-bilish faoliyatini tashkil etish; guruh va jamoa ishining umumiy baholanishi. Ushbu tamoyillar qanday ta’lim texnologiyalarining mohiyatini ifodalaydi?",
+      "variantlar": {
+        "A": "hamkorlik ta’limi texnologiyalarining",
+        "B": "interfaol ta’lim texnologiyalarining",
+        "C": "muammoli ta’limning texnologiyalarini",
+        "D": "tabaqalashtirilgan ta’limning texnologiyalarinin"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Talabalarda ijodiy izlanish, kichik tadqiqotlarni amalga oshirish, muayyan farazlarni ilgari surish, natijalarni asoslash, ma’lum xulosalarga kelish kabi ko‘nikma va malakalarni shakllantirishga xizmat qiladigan ta’lim texnologiyalari qanday texnologiyalar sanaladi?",
+      "variantlar": {
+        "A": "muammoli ta’lim texnologiyalari",
+        "B": "mustaqil ta’lim texnologiyalari",
+        "C": "hamkorlik ta’limi texnologiyalarining",
+        "D": "interfaol ta’lim texnologiyalarining"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Alohida olingan ta’lim jarayonini samarali tashkil etish uchun barcha omillarni inobatga olgan holda uning loyihasi (sxemasi)ni ishlab chiqish nima deb yuritiladi?",
+      "variantlar": {
+        "A": "ta’lim jarayonini loyihalash",
+        "B": "ta’lim jarayonini rejalashtirish",
+        "C": "ta’lim jarayonini soddalashtirish",
+        "D": "ta’lim jarayonini kuzatish"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Ko‘rsatmali qurollar, ko‘rgazmali vositalar, trenajyorlar, ta’limiy dasturlar. Ular o‘quv jarayonida qo‘llaniladigan qanday modellar turiga kiradi?",
+      "variantlar": {
+        "A": "o‘quv modellari turiga",
+        "B": "O‘yin modellari turiga",
+        "C": "Ilmiy texnik modellari turiga",
+        "D": "tajriba modellari turiga"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "O‘qituvchi tomonidan talabani muammoli vaziyat, muammoli masalani hal etishga yo‘naltirish orqali unda bilish faolligini oshirishga yo‘naltirilgan ma’ruza qanday ma’ruza sanaladi?",
+      "variantlar": {
+        "A": "muammoli ma’ruza",
+        "B": "hamkorlik ma’ruzasi",
+        "C": "interfaol ma’ruza",
+        "D": "Onlayin ma’ruza"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "G‘uncha, to‘plam, bog‘lam kabi ma’nolarni anglatib, ilgari surilgan g‘oyalarni umumlashtirish, ular o‘rtasidagi aloqalarni topish imkoniyatini yaratadigan grafik organayzer qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Klaster”",
+        "B": "“Debat”",
+        "C": "Venn diagrammasi",
+        "D": "Nilufar guli"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Real, haqiqatda mavjud bo‘lgan ob’ektning soddalashtirilgan, kichraytirilgan (kattalashtirilgan) yoki unga o‘xshagan nusxasi nima deb ataladi?",
+      "variantlar": {
+        "A": "model",
+        "B": "loyiha",
+        "C": "Texnika",
+        "D": "Xarita"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "O‘quv jarayonida talabalarning jamoada, kichik guruh va juftlikda bilimlarni birgalikda o‘zlashtirishlari, o‘zaro rivojlanishlari, “pedagog-talaba(lar)” munosabatining hamkorlikda tashkil etilishini ifodalovchi ta’lim qanday nomlanadi?",
+      "variantlar": {
+        "A": "hamkorlik ta’limi",
+        "B": "innovatsion ta’lim",
+        "C": "Muammoli ta’limi",
+        "D": "Masofaviy ta’limi"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "1986 yilda F.Slavin tomonidan ishlab chiqildi metod qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Ajurli arra-2”",
+        "B": "“Sinkveyn” (“Besh qator”)",
+        "C": "“SWOT-tahlil”",
+        "D": "BBB jadvali"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Lug‘aviy jihatdan “interfaol” tushunchasi qanday ma’nosini anglatadi?",
+      "variantlar": {
+        "A": "“o‘zaro harakat qilmoq”",
+        "B": "“o‘zaro kelishib olmoq”",
+        "C": "“o‘zaro taxlil qilmoq”",
+        "D": "“o‘zaro fikr qilmoq”"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Ta’lim yoki ma’naviy-ma’rifiy tadbirning asosiy ko‘rsatkichlari va ularning texnologik tavsifini yorituvchi hujjat qanday nomlanadi?",
+      "variantlar": {
+        "A": "texnologik pasport",
+        "B": "texnologik xarita",
+        "C": "texnologik chizma",
+        "D": "texnologik jarayon"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Muammoli ta’limning ilk g‘oyalarini kim asoslagan?",
+      "variantlar": {
+        "A": "J.Dyui",
+        "B": "M.I.Maxmutov",
+        "C": "J.Still",
+        "D": "K.Meredis"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Rag‘batlantiruvchi asos, monokonstruksiya, sotsiokonstruksiya, ijtimoiylashuv, ma’lumotlarni bilishga intilish, refleksiya. Ular innovatsion ta’limning ... sanaladi?",
+      "variantlar": {
+        "A": "algoritmi",
+        "B": "elementi",
+        "C": "loyixa",
+        "D": "amaliy"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Qanday loyihalar muammoni hal etish usul va vositalarini ishlab chiqishga xizmat qiladi?",
+      "variantlar": {
+        "A": "amaliy loyihalar",
+        "B": "axborotli loyihalar",
+        "C": "xamkorlik loyihalar",
+        "D": "Ilmiy loyihalar"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "J.Still, K.Meredis, CH.Temil tomonidan ishlab chiqilgan bo‘lib, “O‘qish va yozish asosida tanqidiy fikrlashni rivojlantirish dasturi”da har bir talaba hamda talabalar guruhlarining fikrlash faolligini oshirish, ularda tanqidiy fikrlash qobiliyatini rivojlantirishga xizmat qiladigan strategiya qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Sinkveyn” (“Besh qator”)",
+        "B": "“SWOT-tahlil”",
+        "C": "“Ajurli arra-2”",
+        "D": "Venn diagrammasi"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Fransuzcha so‘zidan olingan bo‘lib, mashg‘ulotlarda biror-bir mavzu yuzasidan talabalar o‘rtasida o‘zaro bahs uyushtirish, ularning o‘zaro fikr almashishlarini ta’minlashga xizmat qiladigan texnologiya (interfaol meto~ qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Debat”",
+        "B": "“Bilaman. Bilishni xohlayman. Bilib oldim” (BB~",
+        "C": "“Ajurli arra”",
+        "D": "“Aqliy hujum”"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "YAxlit mavzuni bir nechta qismlarga ajratgan holda mazmunini yoritish asosida talabalarning uni puxta o‘zlashtirishi, o‘z bilimlarini boshqalarga etkazib berish layoqatiga ega bo‘lishi ta’minlovchi strategiya qanday nomlanadi?",
+      "variantlar": {
+        "A": "“Ajurli arra”",
+        "B": "“Aqliy hujum”",
+        "C": "“Debat”",
+        "D": "“Bilaman. Bilishni xohlayman. Bilib oldim” (BBB)"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Faoliyat qisqa muddatli, yaxlit tizim xususiyatiga ega bo‘lmay, faqatgina tizimdagi ayrim elementlarni o‘zgartirishga xizmat qilsa u nima deb yuritiladi?",
+      "variantlar": {
+        "A": "novatsiya",
+        "B": "intuitsiya",
+        "C": "innovatsiya",
+        "D": "loyixa"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Tadqiqot metodi, evristik metod, muammoli vaziyatlarni yaratish metodi, muammoli bayon qilish metodi, ijodiy metod, qisman ijodiy metod. Ular qanday ta’limning metodlari hisoblanadi?",
+      "variantlar": {
+        "A": "muammoli ta’lim metodlari",
+        "B": "tabaqalashtirilgan ta’lim metodlari",
+        "C": "Masofaviy ta’lim metodlari",
+        "D": "Vaziyatli ta’lim metodlari"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Ijodiy faollik, yangilikni kiritishga texnologik va metodologik tayyorgarlik, yangicha fikrlash, yuksak muomala madaniyati. Innovatsion faoliyatning ushbu tarkibiy elementlari kim tomonidan ko‘rsatilgan?",
+      "variantlar": {
+        "A": "V.Slastenin",
+        "B": "J.Dyui",
+        "C": "M.I.Maxmutov",
+        "D": "J.Still"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "O‘zgarishlarning ko‘lamiga ko‘ra ta’lim innovatsiyalari qanday turlarga bo‘linadi?",
+      "variantlar": {
+        "A": "tarmoq (lokal), modul va tizim innovatsiyalari",
+        "B": "jamoa tomonidan bevosita yaratilgan yoki o‘zlashtirilgan innovatsiyalar",
+        "C": "pedagogik jarayonda yoki ta’lim tizimini boshqarishda qo‘llaniladigan innovatsiyalar",
+        "D": "YAkka shaxs tomonidan bevosita yaratilgan yoki o‘zlashtirilgan innovatsiyalar"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "YAngi g‘oyalar, tizim yoki faoliyat yo‘nalishini o‘zgatirishga qaratilgan aniq maqsadlar, noan’anaviy yondashuvlar, odatiy bo‘lmagan tashabbuslar, ilg‘or ish uslublari. Ular nimaning ko‘rinishlari sanaladi?",
+      "variantlar": {
+        "A": "innovatsiyaning",
+        "B": "loyihalashning",
+        "C": "maksadning",
+        "D": "Faollikning"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Muayyan tizimning rivojlanishiga yoki uni tubdan o‘zgartirishga xizmat qiladigan faoliyat natijasi qanday nomlanadi?",
+      "variantlar": {
+        "A": "innovatsiya",
+        "B": "novatsiya",
+        "C": "muammo",
+        "D": "texnika"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Qanday loyihalarning natijasi hisobot, ma’ruza, keys va boshqalar o‘rtasida namoyon bo‘ladi?",
+      "variantlar": {
+        "A": "tadqiqot loyihalarining",
+        "B": "axborotli loyihalarning",
+        "C": "Maksadli loyihalarining",
+        "D": "Amaliy loyihalarining"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "O‘quv maqsadiga erishish yoki muammo, muammoli vaziyatni hal qilish yo‘lida talabalar tomonidan izchil amalga oshiriladigan harakatlari majmuasi – bu ...",
+      "variantlar": {
+        "A": "o‘quv loyihaviy faoliyat",
+        "B": "o‘quv amaliy faoliyat",
+        "C": "o‘quv kuzatuv faoliyat",
+        "D": "o‘quv tajriba faoliyat"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Lug‘aviy jihatdan “innovatsiya” tushunchasi qanday ma’noni ifodalaydi?",
+      "variantlar": {
+        "A": "yangilik kiritish",
+        "B": "taklif kiritish",
+        "C": "Maksadni belgilash",
+        "D": "Natijani kuzatish"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Kompyuter, sport, iqtisodiy, harbiy, ishchanlik o‘yinlari va boshqalar o‘quv jarayonida qo‘llaniladigan qanday modellar turiga kiradi?",
+      "variantlar": {
+        "A": "o‘yin modellari turiga",
+        "B": "o‘qshi modellari turiga",
+        "C": "tajriba modellari turiga",
+        "D": "faoliyat modellari turiga"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Muammoni qo‘yish qaysi bosqichlarda amalga oshiriladi",
+      "variantlar": {
+        "A": "muammoni izlash; muammoni qo‘yish; muammoni hal qilish",
+        "B": "muammoni bayon qilish",
+        "C": "muammoni hal qilish yo‘llarini izlash",
+        "D": "samarali yo‘lni aniqlash"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "Modul, muammoli, interfaol, individual, masofaviy, kompyuter, hamkorlik, loyiha, dasturiy, tabaqalashtirilgan, rivojlantiruvchi, o‘yin, gender hamda quvvatni tejovchi ta’lim texnologiyalari qanay umumiy nom bilan ataladi?",
+      "variantlar": {
+        "A": "shaxsga yo‘naltirilgan ta’lim texnologiyalari",
+        "B": "muxitga yo‘naltirilgan ta’lim texnologiyalari",
+        "C": "Maqsadga yo‘naltirilgan ta’lim texnologiyalari",
+        "D": "faoliyatga yo‘naltirilgan ta’lim texnologiyalari"
+      },
+      "javob": "A"
+    },
+    {
+      "savol": "J.Dyui tomonidan ijtimoiy; konstruktiv; badiiy ifodaviy; ilmiy-tadqiqot kabi yo‘nalishlar qanday ta’lim uchun asos qilib belgilangan?",
+      "variantlar": {
+        "A": "muammoli ta’lim uchun",
+        "B": "dasturiy ta’lim uchun",
+        "C": "Maksadli ta’lim uchun",
+        "D": "Masofaviy ta’lim uchun"
+      },
+      "javob": "A"
+    },
+    {
+        "savol": "Muammoni qo‘yish necha sathda kechadi?",
+        "variantlar": {
+        "A": "3 sathda",
+        "B": "1 sathda",
+        "C": "4 sathda",
+        "D": "2 sathda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Muammoli vaziyatni yaratish; vaziyatni tahlil qilish asosida muammoni qo‘yish; farazlarni ilgari surish; yechimni tekshirish. Ular muammoli vaziyatni hal qilish ... sanaladi?",
+        "variantlar": {
+        "A": "bosqichlari",
+        "B": "metodlari",
+        "C": "belgilari",
+        "D": "kurinishlari"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Muammoga oid ma’lumotlarni to‘plash, ularni tahlil qilish, umumlashtirish, mohiyatini yoritish, muammoni hal etish usul va vositalarini tavsiflash, ularning ahamiyatini asoslashga xizmat qiluvchi loyihalar qanday loyihalar sanaladi?",
+        "variantlar": {
+        "A": "axborotli loyihalar",
+        "B": "ijodiy loyihalar",
+        "C": "Aniq loyihalar",
+        "D": "Tajribali loyihalar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bilimlarni muammoli bayon qilish, bilimlarni muammoli bayon qilishning ma’lum bosqichlarida talabalarni izlanishga undash, kichik ilmiy tadqiqotlarni olib borish. Ular qanday ta’limning turlari sanaladi?",
+        "variantlar": {
+        "A": "muammoli ta’limning",
+        "B": "Interfaol ta’limning",
+        "C": "Maksadli ta’limning",
+        "D": "Masofaviy ta’limning"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Talabalarda mavzuga nisbatan tahliliy yondashuv, ayrim qismlar negizida mavzuning umumiy mohiyatini o‘zlashtirish (sintez) ko‘nikmalarini hosil qilishga yordam beradigan grafik organayzer qanday nomlanadi?",
+        "variantlar": {
+        "A": "Venn diagrammasi",
+        "B": "“Baliq skeleti”",
+        "C": "Nilufar guli",
+        "D": "Klaster"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Talabalarda mantiqiy fikrlash qobiliyatini, xotirani, shuningdek, muayyan muammoni hal qilishda o‘z fikrini ochiq, erkin ifadalash malakasini rivojlanishiga xizmat qiladigan strategiya qanday nomlanadi",
+        "variantlar": {
+        "A": "“Skarabey” (“Qo‘ng‘iz”)",
+        "B": "Venn diagrammasi",
+        "C": "“Baliq skeleti”",
+        "D": "Nilufar guli"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Talabaning fikrlash va harakat strategiyasini inobatga olgan holda uning shaxsi, o‘ziga xos xususiyatlari, qobiliyatini rivojlantirishga yo‘naltirilgan ta’lim qanday nomlanadi?",
+        "variantlar": {
+        "A": "shaxsga yo‘naltirilgan ta’lim",
+        "B": "shaxsni tarbiyalovchi ta’lim",
+        "C": "shaxsni yuksaltiruvchi ta’lim",
+        "D": "shaxsni maksadli ta’limi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Inglizcha so‘zdan olingan bo‘lib, berilgan savollarga qisqa, aniq va lo‘nda javob qaytarilishini taqozo etadigan metod qanday nomlanadi",
+        "variantlar": {
+        "A": "“Blits-so‘rov”",
+        "B": "“Bilaman. Bilishni xohlayman. Bilib oldim” (BBB)",
+        "C": "“Skarabey” (“Qo‘ng‘iz”)",
+        "D": "Venn diagrammasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kelib chiqish manbaiga ko‘ra ta’lim innovatsiyalari qanday turlarga bo‘linadi?",
+        "variantlar": {
+        "A": "jamoa tomonidan bevosita yaratilgan yoki o‘zlashtirilgan innovatsiyalar",
+        "B": "radikal, innovatsiyalar",
+        "C": "modifikatsiyalanan innovatsiyalar",
+        "D": "kombinatsiyalangan innovatsiyalar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’lim sohasi yoki o‘quv jarayonida mavjud muammoni yangicha yondashuv asosida yechish maqsadida qo‘llanilib, avvalgidan ancha samarali natijani kafolatlay oladigan shakl, metod va texnologiyalar qanday nomlanadi?",
+        "variantlar": {
+        "A": "ta’lim innovatsiyalari",
+        "B": "ta’lim vositalari",
+        "C": "ta’lim usullari",
+        "D": "ta’lim maqsadlari"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qurilma, moslama, asbob, jihoz va mexanizmlar o‘quv jarayonida qo‘llaniladigan qanday modellar turiga kiradi?",
+        "variantlar": {
+        "A": "texnik modellar turiga",
+        "B": "o‘quv modellari turiga",
+        "C": "O‘yin modellari turiga",
+        "D": "innovatsion modellari turiga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’limiy mazmunga ega loyiha, shuningdek, o‘qituvchi tomonidan tuzilishi majburiy bo‘lgan hujjat qanday nomlanadi?",
+        "variantlar": {
+        "A": "dars ishlanmasi",
+        "B": "tadqiqot hisoboti",
+        "C": "Axborot berish",
+        "D": "Test tuzish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Muammoli bayon, evristik suhbat, muammoli namoyish, izlanishga asoslangan amaliy mashg‘ulot, ijodiy topshiriq, xayoliy muammoli tajriba, muammo farazlarini shakllantirish, masalalarni muammoli echish (optimal variantlarni tanlash), muammoli vazifa, muammoli o‘yin. Ular qanday ta’lim texnologiyalarining turlari hisoblanadi?",
+        "variantlar": {
+        "A": "muammoli ta’lim texnologiyalarining",
+        "B": "tabaqalashtirilgan ta’lim texnologiyalarining",
+        "C": "muxitga yo‘naltirilgan ta’lim texnologiyalari",
+        "D": "Maqsadga yo‘naltirilgan ta’lim texnologiyalari"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Uni qo‘llashda talabalarning vazifasi mantiqiy jihatdan noto‘g‘ri ifodalangan ma’lumotlarni to‘g‘ri dalillarga aylantirish, yuzaga kelgan mantiqiy chalkashlikni tuzatish, fikrlarni muayyan ketma-ketlikda to‘g‘ri joylashtirgan holda uzilgan zanjirni “ulash”dan iborat bo‘ladigan strategiya qanday nomlanadi?",
+        "variantlar": {
+        "A": "“Mantiqiy chalkash zanjir”",
+        "B": "“Sinkveyn” (“Besh qator”)",
+        "C": "“Blits-so‘rov”",
+        "D": "“Bilaman. Bilishni xohlayman. Bilib oldim” (BBB)"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kiritilgan o‘zgarishlarning tavsifiga ko‘ra ta’lim innovatsiyalari qanday turlarga bo‘linadi?",
+        "variantlar": {
+        "A": "radikal, modifikatsiyalangan va kombinatsiyalangan innovatsiyalar",
+        "B": "pedagogik jarayonda qo‘llaniladigan innovatsiyalar",
+        "C": "ta’lim tizimini boshqarishda qo‘llaniladigan innovatsiyalar",
+        "D": "O‘quv loyixalashda qo‘llaniladigan innovatsiyalar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik jarayonni loyihalash qanday uchlikka asoslanadi?",
+        "variantlar": {
+        "A": "loyiha – mazmun – faoliyat",
+        "B": "tashkillashtirish – amalga oshirish – baholash",
+        "C": "Tizimlilik ,maqsadni belgilash",
+        "D": "Aniq natijani kafolatlash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Hal qilinishi zarur, biroq, hali yechish usuli noma’lum bo‘lgan pedagogik xarakterdagi masala – bu ...",
+        "variantlar": {
+        "A": "pedagogik muammo",
+        "B": "ijtimoiy muammo",
+        "C": "Globol muammo",
+        "D": "Sotsiol muammo"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’lim innovatsiyalari necha turga bo‘linadi?",
+        "variantlar": {
+        "A": "4",
+        "B": "2",
+        "C": "6",
+        "D": "8"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ko‘p fikrlilik, suhbat (dialog), fikrlashga asoslangan faoliyat, g‘oyalarning yaratilishi (ilgari surilishi), tanlash imkoniyatining mavjudligi, muvaffaqiyatli vaziyatlarni hosil qilish, refleksiya. Ular qaysi ta’lim texnologiyalarining asosiy belgilari sanaladi?",
+        "variantlar": {
+        "A": "interfaol ta’lim texnologiyalarining",
+        "B": "rivojlantiruvchi ta’lim texnologiyalarining",
+        "C": "muammoli ta’lim texnologiyalarining",
+        "D": "tabaqalashtirilgan ta’lim texnologiyalarining"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O‘qitishning asosiy natijasi – bu",
+        "variantlar": {
+        "A": "talabalar tomonidan o‘zlashtirilgan bilim, ko‘nikma va malakalar, ularda shakllangan bilish ehtiyojlari va qobiliyatlari",
+        "B": "talabalar tomonidan o‘zlashtirilganqoboliyat",
+        "C": "talabalar tomonidan o‘zlashtirilgan ko‘nikma",
+        "D": "shakllangan bilish ehtiyojlari va qobiliyatlari"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’lim jarayonini jadallashtirish bu...",
+        "variantlar": {
+        "A": "ta’lim tizimini me’yoriy loyihalashtirish, axborot texnologiyalarni qo‘llash, o‘qituvchini kasbiy imkoniyatidan to‘liq foydalanish",
+        "B": "axborot texnologiyalarni qo‘llash",
+        "C": "o‘qituvchini kasbiy imkoniyatidan to‘liq foydalanish",
+        "D": "ta’lim tizimini me’yoriy loyihalashtirish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Taksonomiya bu…",
+        "variantlar": {
+        "A": "murakkablik darajasi bo‘yicha o‘qitish maqsadlarini tartibli joylashishini anglatuvchi, atama",
+        "B": "o‘qitish natijalarini tartibli joylashishini anglatuvchi, atama",
+        "C": "o‘quvchilarni faoliyatini anglatuvchi, atama",
+        "D": "o‘qituvchilarni maqsadini anglatuvchi, atama"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "B. Blum taksonomiyasini toifalari bular…",
+        "variantlar": {
+        "A": "bilim, tushunish, qo‘llash, tahlil, sintez, baho tushunish, qo‘llash, tahlil",
+        "B": "bilim, tushunish, qo‘llash",
+        "C": "bilim, tushunish sintez, baho",
+        "D": "tushunish, qo‘llash, tahlil"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys stadining mohiyati bu",
+        "variantlar": {
+        "A": "amaliy vaziyatlarni tahlil etish va hal qilish",
+        "B": "bilimlarni o‘zlashtirish",
+        "C": "nazariy bilimlarni amalda qo‘llash",
+        "D": "namuna asosida topshiriqlarni bajarish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys stadining ilk marta qo‘llanish yili bu...",
+        "variantlar": {
+        "A": "1870 yil",
+        "B": "1850 yil",
+        "C": "1900",
+        "D": "1860"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys stadining ilk marta qo‘llanish sohasi bu...",
+        "variantlar": {
+        "A": "huquq sohasida",
+        "B": "biznes sohasida",
+        "C": "muxandislik sohasida",
+        "D": "quruvchilik sohasida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys-stadining klassik maktablarini soni",
+        "variantlar": {
+        "A": "2 ta",
+        "B": "3 ta",
+        "C": "4 ta",
+        "D": "5 ta"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "“Keys stadi” ma’nosi bu",
+        "variantlar": {
+        "A": "ingl. case - to‘plam, aniq vaziyat, stadi - stadi – o‘rganish",
+        "B": "ingl. case- oddiy vaziyat",
+        "C": "ingl. case- quti, stadi- o‘quv ko‘nikma",
+        "D": "ingl. case– kalit, stadi – malaka"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Muammolikning to‘rtinchi darajasi bu",
+        "variantlar": {
+        "A": "talaba muammoni o‘zi qo‘yadi va uni yechadi",
+        "B": "o‘qituvchi muammoni qo‘yadi, talabalar esa mustaqil yoki o‘qituvchining raxbarligi ostida muammoni echadilar",
+        "C": "talaba muammoni o‘zi qo‘yadi va uni o‘qituvchi yechadi",
+        "D": "talaba muammoni qo‘yadi,o‘qituvchi esa uni yechishga yordam beradi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Amerika keyslarini hajmi",
+        "variantlar": {
+        "A": "o‘nlab sahifali matnni va ko‘plab chizmalarni o‘z ichiga oladi",
+        "B": "bir sahifali matn",
+        "C": "kam hajmli",
+        "D": "faqat chizmalar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Evropa keyslari hajmi",
+        "variantlar": {
+        "A": "kam hajmli",
+        "B": "ko‘p hajmli",
+        "C": "o‘nlab sahifali matn",
+        "D": "ko‘plab chizmalardan iborat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "CHet ellardagi biznes-maktablarda odatiy vaziyatlarni o‘rganishga ajratilgan o‘quv vaqti qismi",
+        "variantlar": {
+        "A": "25 % - 90%",
+        "B": "15 % - 80%",
+        "C": "20 % - 70%",
+        "D": "100%"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys bu",
+        "variantlar": {
+        "A": "vaziyatni tushunish va baholashga imkon beradigan yagona axborot kompleksi",
+        "B": "Vaziyatlar kompleksi",
+        "C": "ko‘plab chizmalardan iborat bo‘lgan axborot kompleksi",
+        "D": "o‘nlab sahifali matn"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keysning quyidagi turlari mavjud bu",
+        "variantlar": {
+        "A": "Tabiiy sharoitdagi, kabinetli, ilmiy-tadqiqotchilik",
+        "B": "O‘tmishdan hozirga kelish tartibidagi Keys",
+        "C": "Syujetli Keys",
+        "D": "kabinetli"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Vaziyat bayoni bo‘yicha Keysning quyidagi turlari mavjud bu",
+        "variantlar": {
+        "A": "O‘tmishdan hozirga kelish rejimidagi keys, vaqt orqaga qaytariladigan keys-xotira, prognostik keys",
+        "B": "Tabiiy sharoitdagi",
+        "C": "kabinetli",
+        "D": "ilmiy-tadqiqotchilik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys ob’ekti bu",
+        "variantlar": {
+        "A": "SHaxsiy, tashkiliy-institutsional, ko‘p sub’ektli",
+        "B": "Ishlab chiqarish",
+        "C": "Korxona",
+        "D": "Tashkilot"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keysda materialni taqdim etish usuli bu",
+        "variantlar": {
+        "A": "hikoya, esse, tahliliy yozishma, jurnalist tergovi, hisobot, ocherk, faktlar, majmui, statistik materiallar majmui, hujjatlar va ishlab chiqarish namunalari majmui",
+        "B": "bosma, elektron, video-keys, audio-keys, multimedia-keys",
+        "C": "faktlar, majmui vaqt orqaga qaytariladigan keys-xotira",
+        "D": "bosma, elektron, statistik materiallar majmui"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys quyidagi hajmda bo‘lishi mumkin...",
+        "variantlar": {
+        "A": "qisqa, o‘rtacha, katta",
+        "B": "uzoq muddatli",
+        "C": "qisqa muddatli",
+        "D": "o‘rta muddatli"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keysni rasmiylashtirish usuli bu",
+        "variantlar": {
+        "A": "bosma, elektron, video-keys, audio-keys,multimedia-keys",
+        "B": "hikoya, esse, tahliliy yozishma, jurnalist tergovi",
+        "C": "hisobot, ocherk, faktlar, majmui",
+        "D": "hisobot, ocherk, faktlar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O‘quv topshirig‘ini taqdim etish usuli",
+        "variantlar": {
+        "A": "Savolli keys, keys- topshiriq",
+        "B": "bosma, elektron",
+        "C": "audio-keys",
+        "D": "multimedia-keys"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Keys uchun axborot yig‘ish usullari bu",
+        "variantlar": {
+        "A": "intervyu, suhbat, o‘rganish (arxiv hujjatlari, hisobotlarni), kuzatuv",
+        "B": "so‘rovnoma varag‘i, anketa",
+        "C": "intervyu olish varag‘i",
+        "D": "har xil jadvallar va boshqalar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologik yordamni tashkil etishga bog`liq ravishda psixologik korreksiyaning qanday turini ko`rsatish mumkin?",
+        "variantlar": {
+        "A": "madaniy oqartuv ishlari, maslahat-tavsiyalar berish, individual va guruhiy korreksiya",
+        "B": "individual va guruhiy korreksiya",
+        "C": "tabiiy,sun'iy va madaniy oqartuv ishlari",
+        "D": "tabiiy,sun'iy,individual va guruhiy korreksiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Abu Ali Ibn Sino o`zining \"Tib Qonunlari\" kitobida sog`liqni saqlash uchun qaysi omillarga e'tibor qaratadi? 1)Yorug`liq va havo.2)Ovqat va suv.3) Harakat va tinchlik.4)Namlik.5)Uyqu va tetiklik. 6) Moddalar almashinuvi.7)Ob-havo.8)Hissiyot",
+        "variantlar": {
+        "A": "1,2,3,5,6,8",
+        "B": "1,2,3,5,7,8",
+        "C": "1,2,3,4,5,6",
+        "D": "1,3,5,6,7,8"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixogigiena–bu...",
+        "variantlar": {
+        "A": "Psixik sog`liqni saqlash va mustahkamlashga yo`naltirilgan tadbirlarni ishlab chiquvchi va amalga oshiruvchi gigiena sohasidir",
+        "B": "Maktabning pedagogik jamoasini, o`quvchilarni va ota-onalarni psixologik bilimlarini egallashga jalb etish,ularning psixologik madaniyatini oshirishga yo`naltirilgan tadbirlar",
+        "C": "Shaxs shakllanishi va psixik rivojlanishida sodir bo`ladigan kechikish, salbiy buzilish va nuqsonlarni bartaraf etish, shaxs va jamoaga faol ijobiy ruhiy ta'sir o`tkazish, shaxslararo munosabatlardagi muvofiqlikni ta'minlashga yo`naltirilgan tadbirlar",
+        "D": "Bolalarni maktabgacha ta'lim va maktab yoshi davomida psixologik jihatdan uzluksiz har tomonlama o`rganish, ularning individual -psixologik xususiyatlarini aniqlash,o`qish xulqatvorlaridagi nuqsonlarning sabablarini aniqlab berishga qaratilgan tadbirlar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bola shakllanishidagi biologik xavf omillariga nimalar kiradi? 1)Homila ustidan qon ko`rishlar; 2)Tsianoz; 3)Daun sindromi. 4)Teri ostidagi yog`qatlamining kamayishi; 5)Infarkt; 6)Nafas qisishi sindromi; 7)Ginekologik operatsiyalar; 8)Muddatidan oldin tug`ilish, bolaning 2,5 kg.dan kam tug`ilishi",
+        "variantlar": {
+        "A": "1,2,4,5,6,7,8",
+        "B": "1,2,3,4,5",
+        "C": "1,2,3,4,5,6,7",
+        "D": "1,2,3,5,7"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bola taraqqiyotiga xavf soluvchi omillar borasida aytilgan ta'kidlardan noto`g`risini belgilang.",
+        "variantlar": {
+        "A": "Salbiy psixosotsial sharoitlar ta'siri biror biologik omil ahamiyatsiz ta'sir ko`rsatganda ortadi",
+        "B": "Rivojlanish ko`rsatkichlari doimo biologik va psixosotsial xavf omillari soni ortishi bilan kamayadi",
+        "C": "hunday xavf omillari mavjudki,ular bola rivojlanishiga qo`shimcha ravishda boshqa omillar ta'sir etgandagina salbiy xususiyatga ega",
+        "D": "Biologik xavf omillari ta'siri ijobiy psixosotsial sharoitlarda \"kamayadi\""
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi muallif psixogigiena vazifalariga ruhiy kasalliklarning vujudga kelish varivojlanishining oldini olish deb qaragan?",
+        "variantlar": {
+        "A": "V.K.Myager",
+        "B": "V.P.Petlenko",
+        "C": "G.K.Ushakov",
+        "D": "N.D.Lakosin"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixogigienani tibbiyot fanlarining mustaqil bo`limi sifatida ajratgan olimlarni belgilang",
+        "variantlar": {
+        "A": "N.D.Lakosin va G.K.Ushakov",
+        "B": "V.K.Myager va G.K.Ushakov",
+        "C": "G.K.Ushakov va V.P.Petlenko",
+        "D": "V.P.Petlenko va Myager V.K."
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixogigiena faqatgina psixiatriya bilan bog`liq bo`lib qolmay, balki tibbiyot psixologiyasi, tibbiyot sotsiologiyasi, valeologiya fanlari bilan bog`liq kompleks fan deb hisoblagan olimni belgilang.",
+        "variantlar": {
+        "A": "D. V.P.Petlenko",
+        "B": "G.K.Ushakov",
+        "C": "N.D.Lakosin",
+        "D": "V.K.Myager"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologik xizmatning ilmiy nuqtai nazarini kimlar amalga oshiradi?",
+        "variantlar": {
+        "A": "Psixolog olimlar",
+        "B": "Bakalavr psixologlar",
+        "C": "Magistr psixologlar",
+        "D": "Psixolog amaliyotchilar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kimlar ekzistensial terapevtik yo`nalish asoschilari hisoblanadi?",
+        "variantlar": {
+        "A": "R.Mey va I.Yalom",
+        "B": "Z.Freyd va R.Mey",
+        "C": "D.Bujental va E.Bern",
+        "D": "Z.Freyd va I.Yalom"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bixeviorizmning asoschisi kim?",
+        "variantlar": {
+        "A": "DJ.Uotson",
+        "B": "I.Yalom",
+        "C": "R.Mey",
+        "D": "Z.Freyd"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ongdan siqib chiqarilgan istak-mayllar yana ong sohasiga o`tkazilib,katarsis yo`li bilan ruhiy jarohat yetkazuvchi kechinmalarni anglatish orqali yordam berishga asoslanadigan psixoterapevtik yo`nalishni belgilang.",
+        "variantlar": {
+        "A": "Psixotahlil ta'limoti",
+        "B": "Psixodrama",
+        "C": "Geshtaltterapiya",
+        "D": "Bixevioral terapiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixotahlilda qo`llaniluvchi metodlar qaysi qatorda to`g`ri berilgan?",
+        "variantlar": {
+        "A": "Erkin assotsiatsiyalar metodi, qarshiliklar tahlili; Qarshiliklar tahlili;Tushlar talqini,interpretatsiya",
+        "B": "Qarshiliklar tahlili va gipnoz",
+        "C": "Ko`chirish tahlili va sun'iy ta'sir",
+        "D": "Tushlar talqini, interpretatsiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Mijozning o`tmishda boshqa muhim ob'ektlarga (odatda ota-onadan birig{ nisbatan his qilgan hissiyotlarini terapevtga ko`chirishini anglatuvchi psixoanalitik terapiyaning muhim hodisasi to`gri ko`rsatilgan javobni belgilang.",
+        "variantlar": {
+        "A": "Transfer",
+        "B": "Regressiya",
+        "C": "Attityud",
+        "D": "Proeksiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Geshtaltterapiyaning asoschisi Fridrix Salomon Perlz qanday usullarni inson shaxsiga va uning individualligiga ziyon etkazadi deb hisoblagan?",
+        "variantlar": {
+        "A": "Introeiktsiya, defleksiya, refleksiya, konfluensiya, proeksiya",
+        "B": "Deduksiya,proeksiya",
+        "C": "Induksiya,konfluensiya",
+        "D": "induksiya,defleksiya,testirovka konfluensiya,proeksiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Quyidagi usullardan qaysi biri geshtaltterapiyada qo`llanilmaydi?",
+        "variantlar": {
+        "A": "Imploziv terapiya",
+        "B": "Bevosita murojaat",
+        "C": "Integratsion anglash",
+        "D": "Bo`rttirish va kuchaytirish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Viktor Frankl tomonidan ishlab chiqilgan insonga o`z hayotining mazmunini topishga yordam beruvchi texnikalar qaysi qatorda noto`g`ri ko`rsatilgan?",
+        "variantlar": {
+        "A": "Desensibilizatsiya metodikasi",
+        "B": "Derefleksiya",
+        "C": "Hayotning personal mazmunini anglash",
+        "D": "Parodaksal intensiya metodikasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "\"Mijozga yo`naltirilgan terapiya\" asarining muallifini toping.",
+        "variantlar": {
+        "A": "A. K.Rodjers",
+        "B": "Yalom",
+        "C": "Z.Freyd",
+        "D": "R.Mey"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "\"Mijozga yo`naltirilgan terapiya\" asari qachon chop etilgan?",
+        "variantlar": {
+        "A": "1951",
+        "B": "1961",
+        "C": "1971",
+        "D": "1981"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "\"A'zolarning to`liqsizligi haqida\" deb nomlan gan asar muallifi kim?",
+        "variantlar": {
+        "A": "A.Adler",
+        "B": "I.Yalom",
+        "C": "Z.Freyd",
+        "D": "E.Bern"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi holatlarda kasb siriga rioya qilinmaydi?",
+        "variantlar": {
+        "A": "Mijoz hayotiga katta xavf solinganda;; mijozni kasalxonaga yotqizish zarur bo`lganda",
+        "B": "Mijoz hayotiga katta xavf solinganda",
+        "C": "Mijozning jismoniy harakatlari",
+        "D": "Uchinchi kishilar manfaatdorligi (qarindoshlar, yaqinlari, mijozning tanishlari)"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kasb tanlash muammolarini hal qilishda qanday testlardan foydalaniladi?",
+        "variantlar": {
+        "A": "\"DDS\" ; \"Kasbiy motivatsiyani aniqlash\" metodikasi va Xolland metodikasi",
+        "B": "\"Qiziqishlar xaritasi\" va Ayzenk testi",
+        "C": "Xolland metodikasi",
+        "D": "\"Kasbiy motivatsiyani aniqlash\" metodikasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologik xizmatning amaliy bosqichini kim amalga oshiradi?",
+        "variantlar": {
+        "A": "Psixolog",
+        "B": "Psixoterapevt",
+        "C": "Psixiatr",
+        "D": "Nevropotolog"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologik xizmatning tashviqot bosqichini kimlar amalga oshiradi?",
+        "variantlar": {
+        "A": "Pedagoglar,metodistlar,didaktlar",
+        "B": "Sinf rahbari ota-ona, psixolog",
+        "C": "Vrach, metodist, psixolog",
+        "D": "Ilmiy bo`lim mudiri, nevropotolog, psixolog"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Rossiyadagi psixologik xizmat bo`yicha ilmiy tadqiqot olib borgan va maktab yaratgan psixolog kim?",
+        "variantlar": {
+        "A": "Dubrovina",
+        "B": "Rubinshteyn",
+        "C": "Samoukina",
+        "D": "Prixojan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologik xizmatning asosiy bo`g`inlari sonini aniqlang.",
+        "variantlar": {
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "5"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Empatiya–bu...",
+        "variantlar": {
+        "A": "odamning boshqa odamni psixologik his etishga va tushunishga,o`z dunyoqarashin vaqtincha esdan chiqarib uning ko`zi bilan dunyoga qarashga tayyorligidi",
+        "B": "bolalarni maktabgacha ta'lim va maktab yoshi davomida psixologik jihatdan uzluksiz har tomonlama o`rganish,ularning individual-psixologik xususiyatlarini aniqlash,o`qish xulqatvorlaridagi nuqsonlarning sabablarini aniqlab berish",
+        "C": "shaxs shakllanishi va psixik rivojlanishida sodir bo`ladigan kechikish,salbiy buzilish va nuqsonlarni bartaraf etish,shaxs va jamoaga faol ijobiy ruhiy ta'sir o`tkazish,shaxslararo munosabatlardagi muvofiqlikni ta'minlash",
+        "D": "maktabning pedagogik jamoasini,o`quvchilarni va ota-onalarni psixologik bilimlarini egallashga jalb etish,ularning psixologik madaniyatini oshirish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Quyida berilgan ta'kidlardan qaysi biri noto`g`ri?",
+        "variantlar": {
+        "A": "Psixolog-maslahatchining kasbiy faoliyati ma'naviy-axloqiy va yuridik asoslarga nomuvofiqlikka tayanishi kerak",
+        "B": "Mijozlar bilan ishlashda psixolog-maslahatchi halollik va ochiqlik tamoyillariga amal qiladi",
+        "C": "Psixolog-maslahatchi o`z ishini mijoz shaxsini qadr-qimmatini so`zsiz hurmat qilish va daxlsizligi asosida tashkil etadi",
+        "D": "Psixolog-maslahatchining kasbiy faoliyati u mijozga taklif etgan tavsiyalari uchun mijoz oldida uning mas'uliyati bilan ifodalanadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixolog-maslahatchi ega bo`lishi va mijoz bilan muloqotda namoyon etishi kerak bo`lgan sifatlar qaysi qatorda noto`g`ri berilgan?",
+        "variantlar": {
+        "A": "Huquqini o`rgatish, mijozga o`z maslahatlariga amal qilishni majburlash",
+        "B": "Mijozning o`zini o`zgartira olishiga ishonchi va qat'iyligini uyg`otishni bilish",
+        "C": "O`zi va mijoz o`rtasida to`g`ri psixologik masofani saqlashni bilish",
+        "D": "Mijozni faqat o`z tashvishlaridan qutilishiga,balki uning kechinmalarini to`g`ri yo`lga yo`naltirishga tayyorligi va intilishi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixolog-maslahatchi ega bo`lishi va mijoz bilan muloqotda namoyon etishi kerak bo`lgan sifatlar qaysi qatorda to`g`ri berilgan?",
+        "variantlar": {
+        "A": "Empatiya,hamdardlik,tashvishlanishga qodirligi;Ochiqlik;Mijozga ishonish,uning o`z muammolarini mustaqil hal qila olishi mumkinligiga ishonch bildirish",
+        "B": "Hamdardlik va manfaat uchun munosabat qilish",
+        "C": "Empatiya, hamdardlik, tashvishlanishga qodirligi; ko'p ham yordam bermaslik",
+        "D": "Mijozga ishonish, uning o`z muammolarini mustaqil hal qila olishi mumkinligiga ishonch bildirish; ko'p ochiq bo'lmaslik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Korreksion ta'sir ko`rsatishda kasbiy tayyorlikning asosiy mezonlari nimalardan iborat?",
+        "variantlar": {
+        "A": "Nazariy mezon, Amaliy mezon, Shaxsiy tayyorlik",
+        "B": "Ilmiy mezon, Tabiiy mezon, Nazariy mezon",
+        "C": "Jismoniy mezon, Amaliy mezon",
+        "D": "Madaniy mezon, Shaxsiy tayyorlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Professional tayyorlikga qanday yondashuvlar mavjud?",
+        "variantlar": {
+        "A": "Umumiy yondashuv,Eklektizm turli nazariyalarga yondashish,Bir nazariyaga tayanib ishlash,bir hil yondashuv",
+        "B": "Tabiiy,Sun'iy va Eklektizm–turli nazariyalarga yondashish",
+        "C": "Tabiiy va Bir nazariyaga tayanib ishlash, bir hil yondashuv",
+        "D": "Umumiy va Maxsus yondashuv"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Korreksion ish amaliyotida og`ishlarning kelib chiqishini organik yetilish tempining sekinlashuvi bilan izohlaydigan modelni aniqlang.",
+        "variantlar": {
+        "A": "Biologik model",
+        "B": "Pedagogik model",
+        "C": "Interaksionistik model",
+        "D": "Tibbiy model"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Korreksion ish amaliyotida tibbiy modelning mohiyati nimadan iborat?",
+        "variantlar": {
+        "A": "rivojlanishdagi og`ish, qiyinchiliklar va muammolarni anomal rivojlanish sohasiga olib chiqadi",
+        "B": "og`ishlarning kelib chiqishini organik yetilish tempining sekinlashuvi bilan izohlaydi",
+        "C": "og`ishlarning sababini pedagogik va ijtimoiy qarovsizlikda ko`radi",
+        "D": "taraqqiyot muammolarini vujudga kelishida shaxs va muhit o`rtasidagi o`zaro ta'sirlarning buzilishi, xususan, bolaning sensor va ijtimoiy deprivatsiyasi oqibatlarini alohida qayd etib o`tadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Korreksion ish amaliyotida taraqqiyot muammolarini vujudga kelishida shaxs va muhit o`rtasidagi o`zaro ta'sirlarning buzilishi, xususan, bolaning sensor va ijtimoiy deprivatsiyasi oqibatlarini alohida qayd etib o`tuvchi modelni aniqlang.",
+        "variantlar": {
+        "A": "Interaksionistik model",
+        "B": "Tibbiy model",
+        "C": "Biologik model",
+        "D": "Pedagogik model"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Fransuz maktab psixologiyasining otasi kim?",
+        "variantlar": {
+        "A": "Bine",
+        "B": "Ayzenk",
+        "C": "Simon",
+        "D": "Levin"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "A.Bine psixologik xizmat sohasida nechanchi yili ish boshlagan?",
+        "variantlar": {
+        "A": "1894",
+        "B": "1890",
+        "C": "1905",
+        "D": "1911"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Fransiyada psixologik-pedagogik yordam guruhlari qachon tashkil etildi?",
+        "variantlar": {
+        "A": "1970",
+        "B": "1990",
+        "C": "1980",
+        "D": "1950"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Maktabgacha tarbiya muassasasidagi psixologga ota-onalarning birinchi guruh murojaati nimadan iborat?",
+        "variantlar": {
+        "A": "Bolalarning psixik va aqliy rivojlanishini aniqlash uchun murojaat",
+        "B": "Guruhdagi shaxslararo munosabatni aniqlash uchun murojaat",
+        "C": "Oilaviy munosabatlarni qanday qilib yaxshilash bo`yicha murojaat",
+        "D": "Oilaviy sharoitini qanday qilib yaxshilash bo`yicha murojaat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixokorreksiya samaraliligini aniqlovchi omillar nimalardan iborat? 1)Mijozning kutgan natijasi 2)Mijozni mavjud bo`lgan muammolaridan xalos bo`lishi 3)Mijoz muammosining harakteri 4)Mijozning birgalikdagi faoliyatga tayyorgarligi 5)Korreksion tadbirni o`tkazayotgan psixologning kutgan natijasi 6)Psixologning shaxsiy va professional tayyorligi",
+        "variantlar": {
+        "A": "1,2,3,4,5,6",
+        "B": "3,4,5,6",
+        "C": "2,4,5,6",
+        "D": "1,2,3,4"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’limni dasturlashtirish tamoyili ning mohiyati nimadan iborat?",
+        "variantlar": {
+          "A": "Avval psixolog bilan birgalikda, kеyinchalik mustaqil ravishda bajarish orqali zaruriy malakalarni shakllantiruvchi bir qator izchil muolajalardan iborat dasturlar",
+          "B": "Amaliy harakatlarni uyushtirishning turli nеgizlariga asoslanadi",
+          "C": "Harakatlarning turli komponеntlarini o`zlashtirishga va turli harakatlarni tadrijiy ravishda shakllantirishga qaratilgan",
+          "D": "Korrеksion dasturlarni tuzishda yaxshi taraqqiy etgan psixik jarayonlarga suyanish va ularni aktivlashtiruvchi mеtodlardan foydalanish maqsadga muvofiqligini ko`rsatadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Umumiy «kontinual» yondashuvning mohiyati nimadan iborat?",
+        "variantlar": {
+          "A": "Aniq korrеksion mеtod va mеtodikalarni egallash",
+          "B": "Mutaxassis bir nazariyaga yondashib uni mukammal o`rganib, profеssional fundamеntga ega bo`lgach, tayanch nazariya chеgarasidan tashqariga chiqa boshlashi",
+          "C": "Korrеksion ishlarning nazariy asosini bilish",
+          "D": "Psixolog o`zining shaxsiga doir muammolarini hal qilganligi, ayniqsa, mijozning muammolariga o`xshash muammolar"
+        },
+        "javob": "B"
+    },
+    {
+        "savol": "Psixologning turli nazariy va amaliy bilimlardan foydalani bilish ko`rishiga asoslangan yondashuv qaysi javobda to`g`ri ko`rsatilgan?",
+        "variantlar": {
+          "A": "Eklеktizm",
+          "B": "Umumiy yondashuv",
+          "C": "Bir nazariyaga tayanib ishlash, bir xil yondashuv",
+          "D": "Maxsus yondashuv"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Korreksion ta’sirga amaliy tayyorlik deganda nima tushuniladi?",
+        "variantlar": {
+          "A": "Aniq korrеksion mеtod va mеtodikalarni egallash",
+          "B": "Korrеksion ishlarning nazariy asosini bilish",
+          "C": "Psixolog o`zining shaxsiga doir muammolarini hal qilganligi, ayniqsa, mijozning muammolariga o`xshash muammolar",
+          "D": "Psixologning turli nazariy va amaliy bilimlardan foydalanishi"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "R.Kochyunas psixolog-maslahatchi mas'uliyatli bo`lishi lozim bo`lgan qanday vaziyatlarni ko`rsatib o`tgan?",
+        "variantlar": {
+          "A": "1,2,3,4,5",
+          "B": "1,2,3,5",
+          "C": "2,4,5",
+          "D": "1,2,4,5"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "O`z ichiga mijozning o`ziga xos bo`lgan individual tomonlarini–uning qiziqishlari, psixik taraqqiyoti, o`rgana olish qobiliyatlari kabi−hisobga oladigan korrеksion modеlni aniqlang?",
+        "variantlar": {
+          "A": "Korrеksiyaning individual modеli",
+          "B": "Korrеksiyaning umumiy modеli",
+          "C": "Korrеksiyaning tipik (odatiy) modеli",
+          "D": "Korrеksiyaning tabiiy modеli"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Amaliy harakatlarni uyushtirishning turli nеgizlariga asoslanadigan, harakatlarning turli komponеntlarini o`zlashtirishga va turli harakatlarni tadrijiy ravishda shakllantirishga qaratilgan korrеksion modеl qaysi javobda to`g`ri ko`rsatilgan?",
+        "variantlar": {
+          "A": "Korrеksiyaning tipik (odatiy) modеli",
+          "B": "Korrеksiyaning umumiy modеli",
+          "C": "Korrеksiyaning individual modеli",
+          "D": "Korrеksiyaning sun’iy modеli"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Korrеksion ta'sir etish modеli to`g`ri ko`rsatilgan javobni belgilang.",
+        "variantlar": {
+          "A": "Korrеksiyaning umumiy modеli, Korrеksiyaning tipik (odatiy) modеli, Korrеksiyaning individual modеli",
+          "B": "Korrеksiyaning umumiy modеli",
+          "C": "Korrеksiyaning tipik (odatiy) modеli",
+          "D": "Korrеksiyaning maxsus modеl"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Psixik jarayonlar tuzilmasining turli darajalariga tayanish tamoyilining mohiyati nimadan iborat?",
+        "variantlar": {
+          "A": "Korrеksion dasturlarni tuzishda yaxshi taraqqiy etgan psixik jarayonlarga suyanish va ularni aktivlashtiruvchi mеtodlardan foydalanish maqsadga muvofiqligini ko`rsatadi",
+          "B": "Harakatlarning turli komponеntlarini o`zlashtirishga va turli harakatlarni tadrijiy ravishda shakllantirishga qaratilgan",
+          "C": "Amaliy harakatlarni uyushtirishning turli nеgizlariga asoslanadi.",
+          "D": "Avval psixolog bilan birgalikda, kеyinchalik mustaqil ravishda bajarish orqali zaruriy malakalarni shakllantiruvchi bir qator izchil muolajalardan iborat dasturlar."
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Psixokorrеksion ishlarda mijoz psixologik ta'sirdan so`ng nimalarga asosan baholanadi?",
+        "variantlar": {
+          "A": "Ichki kеchinmalarning sub'еktiv mohiyatining o`zgarganligi, ta'sir etgandan so`ng mijozning ijobiy tomonga o`zgarishi",
+          "B": "Ta'sir etgandan so`ng mijozning ijobiy tomonga o`zgarishi, korrеksion tadbirni o`tkazayotgan psixologning kutgan natijasi",
+          "C": "Psixologning shaxsiy va profеssional tayyorligi",
+          "D": "Ichki kеchinmalarning sub'еktiv mohiyatining o`zgarganligi, Psixologning shaxsiy va profеssional tayyorligi"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Taraqqiyot qiyinchiliklarining tashqi alomatlarini bartaraf etishga qaratilgan korreksiya turini belgilang.",
+        "variantlar": {
+          "A": "Simptomatik korrеksiya",
+          "B": "Individual korrеksiya",
+          "C": "Psixoanalitik terapiya",
+          "D": "Kauzal korrеksiya"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Mavjud muammolarni vujudga kеltirayotgan sabablarni yo`q qilishga qaratilgan korreksiya turi qaysi javobda to`g`ri ko`rsatilgan?",
+        "variantlar": {
+          "A": "Kauzal korrеksiya",
+          "B": "Individual korrеksiya",
+          "C": "Simptomatik korrеksiya",
+          "D": "Psixoanalitik terapiya"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Korrеksion ta'sir ko`rsatishda kasbiy tayyorlikning nazariy mеzoni nimani anglatadi?",
+        "variantlar": {
+          "A": "Korrеksion ishlarning nazariy asosini bilish",
+          "B": "Psixolog o`zining shaxsiga doir muammolarini hal qilganligi, ayniqsa, mijozning muammolariga o`xshash muammolar",
+          "C": "Psixologning turli nazariy va amaliy bilimlardan foydalanishi",
+          "D": "Aniq korrеksion mеtod va mеtodikalarni egallash"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Korrеksion ta'sir ko`rsatishda shaxsiy tayyorlikning mohiyati nimadan iborat?",
+        "variantlar": {
+          "A": "Psixolog o`zining shaxsiga doir muammolarini hal qilganligi (ayniqsa, mijozning muammolariga o`xshash muammolar bo`lganda)",
+          "B": "Korrеksion ishlarning nazariy asosini bilish",
+          "C": "Psixologning turli nazariy va amaliy bilimlardan foydalanishi",
+          "D": "Aniq korrеksion mеtod va mеtodikalarni egallash"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Psixolog-konsultant uchun zarur bo`lgan xususiyatlarga nimalar kiradi?",
+        "variantlar": {
+          "A": "1,2,3,5",
+          "B": "1,2,3,4",
+          "C": "1,3,4,5",
+          "D": "2,3,4,5"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Korrеksion ta'sir ko`rsatishda kasbiy tayyorlikning qanday mеzonlari mavjud?",
+        "variantlar": {
+          "A": "Shaxsiy tayyorlik, Amaliy mеzon, Nazariy mеzon",
+          "B": "Ilmiy mezon, Tabiiy mezon, Shaxsiy tayyorlik",
+          "C": "Shaxsiy tayyorlik, Tabiiy mezon, Nazariy mеzon",
+          "D": "Sun’iy mezon, Amaliy mеzon, Nazariy mеzon"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Shaxsning kasbga psixofiziologik moslashuvi deganda nima tushuniladi?",
+        "variantlar": {
+          "A": "Mеhnat vaqtida zarur bo`ladigan shart-sharoitlarni o`zlashtirish jarayoni",
+          "B": "Mеhnat tashkilotidagi turmush xususiyatlari va bo`sh vaqtni o`tkazish an'analarini o`zlashtirish",
+          "C": "Xodimning o`z kasbiga nisbatan barqaror ijobiy munosabatda bo`lishining rivojlanishi",
+          "D": "Korxona (jamoaning tashkiliy tuzilishi, boshqaruv tizimi va ishlab chiqarish jarayonida xizmat ko`rsatish tizimini, mеhnat va dam olish rеjimini o`zlashtirish"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Maxsus kasbiy dеformatsiya deganda nima tushuniladi?",
+        "variantlar": {
+          "A": "Kasbning ma'lum mutaxassisliklariga moslashish jarayonida sodir bo`luvchi dеformatsiya turi",
+          "B": "Faoliyat motivatsiyasining o`zgarishi (motivning maqsadga yo`naltirilganligi) qadriyatlar tizimining qayta tuzilishi, pеssimizm, yangiliklarga ishonchsiz munosabat",
+          "C": "Uzoq yillar davomida olib borilgan kasbiy faoliyat natijasida ma'lum bir kasbiy muhim ba'zan nomuhim xususiyatlar ham shakllanishi",
+          "D": "Shaxsning individual psixologik xususiyatlari (tеmpеramеnt, xaraktеr, qobiliyat) hamda faoliyatlarining psixologik tuzilishi o`rtasidagi aloqadorlikka asoslanadi."
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Ijtimoiy-tashkiliy moslashuv nima?",
+        "variantlar": {
+          "A": "Korxona (jamoaning tashkiliy tuzilishi, boshqaruv tizimi va ishlab chiqarish jarayonida xizmat ko`rsatish tizimini, mеhnat va dam olish rеjimini o`zlashtirish",
+          "B": "Mеhnat tashkilotidagi turmush xususiyatlari va bo`sh vaqtni o`tkazish an'analarini o`zlashtirish",
+          "C": "Xodimning o`z kasbiga nisbatan barqaror ijobiy munosabatda bo`lishining rivojlanishi",
+          "D": "Mеhnat tashkiloti (jamoasi)ning ijtimoiy-psixologik xususiyatlarini o`zlashtirish, unda qaror topgan o`zaro munosabatlar tizimiga kirishda uning a'zolari bilan o`zaro ijobiy hamjihat bo`lish."
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Shaxsning kasbga ijtimoiy-psixologik moslashuvi deganda nima tushuniladi?",
+        "variantlar": {
+          "A": "Mеhnat tashkiloti (jamoasi)ning ijtimoiy-psixologik xususiyatlarini o`zlashtirish, unda qaror topgan o`zaro munosabatlar tizimiga kirishda uning a'zolari bilan o`zaro ijobiy hamjihat bo`lish",
+          "B": "Mеhnat tashkilotidagi turmush xususiyatlari va bo`sh vaqtni o`tkazish an'analarini o`zlashtirish",
+          "C": "Xodimning o`z kasbiga nisbatan barqaror ijobiy munosabatda bo`lishining rivojlanishi",
+          "D": "Ayrim kasbiy jihatdan zarur xislatlarning shakllanishi"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Dеformatsiya tushunchasi qanday ma’noni anglatadi?",
+        "variantlar": {
+          "A": "Organizmga ta'sir etuvchi va unda muhim xaraktеr xususiyatini hosil qiluvchi o`zgarish",
+          "B": "Xodimlar uchun mеhnat vaqtida zarur bo`ladigan shart-sharoitlarni o`zlashtirish jarayon",
+          "C": "Mеhnat tashkilotidagi turmush xususiyatlari va bo`sh vaqtni o`tkazish an'analarini o`zlashtirish",
+          "D": "Korxona (jamoaning tashkiliy tuzilishi, boshqaruv tizimi va ishlab chiqarish jarayoniga xizmat ko`rsatish tizimini, mеhnat va dam olish rеjimini o`zlashtirish"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Individuallashgan dеformatsiya nima?",
+        "variantlar": {
+          "A": "Uzoq yillar davomida olib borilgan kasbiy faoliyat natijasida ma'lum bir kasbiy muhim ba'zan nomuhim xususiyatlar ham shakllanishi",
+          "B": "Kasbning ma'lum mutaxassisliklariga moslashish jarayonida sodir bo`luvchi dеformatsiya turi",
+          "C": "Shaxsning individual psixologik xususiyatlari (tеmpеramеnt, xaraktеr, qobiliyat) hamda faoliyatlarining psixologik tuzilishi o`rtasidagi aloqadorlikka asoslanadi",
+          "D": "Faoliyat motivatsiyasining o`zgarishi (motivning maqsadga yo`naltirilganligi), qadriyatlar tizimining qayta tuzilishi, pеssimizm, yangiliklarga ishonchsiz munosabat."
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Kasbiy faoliyatning mazmuni xodimlarning u yoki bu vazifani bajarishlari bilan emas, balki organizmni kasbning ma'lum jihatlariga moslashishi bilan bog`liqligini o`rgangan olimni belgilang",
+        "variantlar": {
+          "A": "S.G.Gellеrshtеyn",
+          "B": "E.E.So`manyuk",
+          "C": "Z.Frey",
+          "D": "E.F.Zееr"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Kasbiy deformatsiyani 4 turga bo`lgan olimni belgilang",
+        "variantlar": {
+          "A": "E.F.Zееr. va E.E.So`manyuk",
+          "B": "Z.Freyd",
+          "C": "S.G.Gellеrshtеyn",
+          "D": "E.E.So`manyuk"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Refleksiya tushunchasi qanday ma’noni anglatadi?",
+        "variantlar": {
+          "A": "Muloqot jarayonida suhbatdoshning pozitsiyasida turib, o`zini tasavvur qilishdir, o`ziga birovning ko`zi bilan qarashga intilishdir",
+          "B": "Xodimlar uchun mеhnat vaqtida zarur bo`ladigan shart-sharoitlarni o`zlashtirish jarayoni",
+          "C": "Mеhnat tashkilotidagi turmush xususiyatlari va bo`sh vaqtni o`tkazish an'analarini o`zlashtirish",
+          "D": "Korxona (jamoaning tashkiliy tuzilishi, boshqaruv tizimi va ishlab chiqarish jarayoniga, xizmat ko`rsatish tizimini, mеhnat va dam olish rеjimini o`zlashtirish."
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Psixologik ta'sir deganda nima tushuniladi?",
+        "variantlar": {
+          "A": "Bu turli vositalar yordamida insonlarning fikrlari, hissiyotlari va hatti-harakatlariga ta'sir ko`rsata olishdir",
+          "B": "Muloqot jarayonida suhbatdoshning pozitsiyasida turib, o`zini tasavvur qilishdir, o`ziga birovning ko`zi bilan qarashga intilishdir",
+          "C": "Mеhnat tashkilotidagi turmush xususiyatlari va bo`sh vaqtni o`tkazish an'analarini o`zlashtirish",
+          "D": "Xodimlar uchun mеhnat vaqtida zarur bo`ladigan shart-sharoitlarni o`zlashtirish jarayoni"
+        },
+        "javob": "A"
+      },
+      {
+        "savol": "Ikki yoki undan ortiq kishilar o`rtasidagi axborot ayriboshlash, o`zaro ta'sir va bir-birini tushunishdan iborat jarayon bu…………",
+        "variantlar": {
+          "A": "Muloqot",
+          "B": "Afaziya",
+          "C": "Refleksiya",
+          "D": "Stereotiplashtirish"
+        },
+        "javob": "A"
+      },
+    {
+        "savol": "So`zlovchining nutqi qanday nutq hisoblanadi?",
+        "variantlar": {
+        "A": "Faol nutq",
+        "B": "Passiv nutq",
+        "C": "Monologik nutq",
+        "D": "Ichki nutq"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Berilgan axborotni qabul qiluvchi inson…………",
+        "variantlar": {
+        "A": "Retsipient",
+        "B": "Efferent",
+        "C": "Аfferent",
+        "D": "Kommunikator"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Boshqa kishiga axborot beruvchi kishi bu…",
+        "variantlar": {
+        "A": "Kommunikator",
+        "B": "Efferent",
+        "C": "Аfferent",
+        "D": "Axborot uzatuvchi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`zini boshqa kishi o`rniga qo`yish orqali unga o`zini tenglashtirish bu…",
+        "variantlar": {
+        "A": "Identifikasiya",
+        "B": "Refleksiya",
+        "C": "Stereotiplashtirish",
+        "D": "Muloqot"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tinglovchining nutqi…………hisoblanadi",
+        "variantlar": {
+        "A": "Passiv",
+        "B": "Faol",
+        "C": "Tashqi",
+        "D": "Monolog"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Muloqotning qanday bosqichlari mavjud?",
+        "variantlar": {
+        "A": "O`z-o`zi bilan muloqot, Boshqalar bilan muloqot va Ajdodlar bilan muloqot",
+        "B": "O`z-o`zi bilan muloqot va Avlodlar bilan muloqot",
+        "C": "Tengdoshlar bilan muloqot va Boshqalar bilan muloqot",
+        "D": "Hayvonlar bilan muloqot, Boshqalar bilan muloqot va Ajdodlar bilan muloqot"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "…………ijtimoiy mavqeini egallab turuvchi har bir kishidan atrofdagilar kutadigan ma'qullangan xulq-atvor namunasi tushuniladi.",
+        "variantlar": {
+        "A": "Rol",
+        "B": "Refleksiya",
+        "C": "Stereotipizatsiya",
+        "D": "Kommunikativ"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Intеrprеtatsiya tushunchasi qanday ma’noni anglatadi?",
+        "variantlar": {
+        "A": "Voqеalarni asosiy mazmuni yoki sababini aniqlash",
+        "B": "Mijoz bilan suhbatda uning tili xususiyatlarini egallab olish va foydalanish",
+        "C": "Mijozning individual xususiyatlarini o`rganish",
+        "D": "Mijozga sеzdirmay, uning gap va harakatlarini takrorlash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologning tashqi ko`rinishi va kiyimi qanday bo`lishi lozim?",
+        "variantlar": {
+        "A": "Auditoriyaga mos bo`lishi",
+        "B": "Oxirgi modada bo`lishi",
+        "C": "Barcha taqinchoqlarni taqishi",
+        "D": "Kostyum yubkada bo`lishi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologning mijoz bilan muloqot jarayonidagi «Oydinlashtirish» uslubi nimani anglatadi?",
+        "variantlar": {
+        "A": "Mijozga sеzdirmay, uning gap va harakatlarini takrorlash",
+        "B": "Mijoz aytgan oxirgi so`zlarni shunchaki savol shaklida takrorlash va undan aytilgan gaplar to`g`riligini tasdiqlashni yoki rad qilishni kutish",
+        "C": "Mijoz bilan suhbatda uning tili xususiyatlarini egallab olish va foydalanish",
+        "D": "Mijozning fikrini rag`batlantirib turuvchi «nima», «qanday», «qanday qilib», «nima uchun» kabi savollarni uning oldiga qo`yish"
+        },
+        "javob": "D"
+    },
+    {
+        "savol": "Pеdagogik rеabilitatsiya funktsiyasining mazmuni nima?",
+        "variantlar": {
+        "A": "O`quvchilarning obro`sini ko`tarish",
+        "B": "Tarbiyasi qiyin bolalar bilan ishlash",
+        "C": "O`quvchilarga ishonish",
+        "D": "O`quvchilarni boshqarish"
+        },
+        "javob": "B"
+    },
+    {
+        "savol": "Psixolog o`zini maktabda rеklama qilishi nеcha bosqichdan tashkil topadi?",
+        "variantlar": {
+        "A": "4",
+        "B": "1",
+        "C": "2",
+        "D": "5"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologning mijoz bilan muloqot jarayonidagi «Pеrifraza» uslubining mohiyati nimadan iborat?",
+        "variantlar": {
+        "A": "Mijoz dardlarini aytayotganida psixolog-maslahatchi tomonidan mijozning gapi mazmunini tushunish, aniqlash uchun aytiladigan sеkin, gap davomidagi rеplika, luqma",
+        "B": "Mijozga sеzdirmay, uning gap va harakatlarini takrorlash",
+        "C": "Mijoz bilan suhbatda uning tili xususiyatlarini egallab olish va foydalanish",
+        "D": "Mijozning fikrini erkin, lеkin juda aniq umumlashtirilgan shaklda bеrish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologning mijoz bilan muloqot jarayonidagi «Umumlashtirish» uslubi nimani anglatadi?",
+        "variantlar": {
+        "A": "Mijozning fikrini erkin, lеkin juda aniq umumlashtirilgan shaklda bеrish",
+        "B": "Mijoz dardlarini aytayotganida psixolog-maslahatchi tomonidan mijozning gapi mazmunini tushunish, aniqlash uchun aytiladigan sеkin, gap davomidagi rеplika, luqma",
+        "C": "Mijozga sеzdirmay, uning gap va harakatlarini takrorlash",
+        "D": "Mijoz bilan suhbatda uning tili xususiyatlarini egallab olish va foydalanish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kollaj–bu",
+        "variantlar": {
+        "A": "Arttеrapеvtik mеtod",
+        "B": "Proforiеntatsion mеtod",
+        "C": "Sotsiomеtrik mеtod",
+        "D": "Proеktiv mеtod"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kasbiy qiziqishlarni aniqlashda asosan qaysi tеstdan foydalaniladi?",
+        "variantlar": {
+        "A": "Klimov",
+        "B": "Kеrn-Yirasеk",
+        "C": "Dеmbo-Rubinshtеyn",
+        "D": "Ayzеnk"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Maktabga bolalarni qabul qilishda asosan qaysi tеstdan foydalaniladi?",
+        "variantlar": {
+        "A": "Kеrn-Yirasеk",
+        "B": "Dеmbo-Rubinshtеyn",
+        "C": "Klimov",
+        "D": "Ayzеnk"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi davlatda birinchi marta psixologik xizmat paydo bo`ldi?",
+        "variantlar": {
+        "A": "Amеrikada",
+        "B": "Rossiya",
+        "C": "Frantsiyada",
+        "D": "Gеrmaniyada"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Arttеrapiyaning bosqichlari nechta?",
+        "variantlar": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "6"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "2-profilaktikaning maqsadi nimadan iborat?",
+        "variantlar": {
+        "A": "Qiyinchiliklarni erta aniqlab uni yo`qotish",
+        "B": "O`qituvchiga va dirеktorga yordam bеrish",
+        "C": "Ota-onalarga yordam bеrish",
+        "D": "O`quvchilar va o`qituvchilar orasida qulay psixologik iqlim yaratish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kollaj tеxnikasidan foydalanish bosqichlari nechta?",
+        "variantlar": {
+        "A": "5",
+        "B": "4",
+        "C": "3",
+        "D": "2"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Rossiyadagi psixologik xizmat bo`yicha ilmiy tadqiqot olib borgan va maktab yaratgan psixolog kim?",
+        "variantlar": {
+        "A": "Dubrovina",
+        "B": "Samoukina",
+        "C": "Nеmov",
+        "D": "Prixojan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Arttеrapiya dastlab qaysi yo`nalishda paydo bo`lgan?",
+        "variantlar": {
+        "A": "Psixoanalizda",
+        "B": "Bixеviorizmda",
+        "C": "Kognitiv psixologiyada",
+        "D": "Gеshtalt psixologiyada"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Arttеrapiya......",
+        "variantlar": {
+        "A": "San’at bilan da'volash",
+        "B": "Ukol bilan da'volash",
+        "C": "Ertak bilan da'volash",
+        "D": "O`yin bilan da'volash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixodramaning asoschisini belgilang",
+        "variantlar": {
+        "A": "Y.L.Morеno",
+        "B": "Dj.Grinder",
+        "C": "R.Bendler",
+        "D": "F.Perlz"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Arttеrapiyaga kiruvchi terapevtik usullar qaysi javobda noto`g`ri ko`rsatilgan?",
+        "variantlar": {
+        "A": "Autogen mashqlar",
+        "B": "Kollaj",
+        "C": "Musiqa terapiya",
+        "D": "Rasm terapiyasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "V.Satir oilaviy munosabatlar tizimi ni qanday ta’riflaydi?",
+        "variantlar": {
+        "A": "Har bir oilaga xos bo`lgan o`zaro munosabatlar “xaritasi”",
+        "B": "Ota-onalik ustanovkalari va ularning farzand tarbiyalashga ta’siri",
+        "C": "Ota-onasining oilasida ko`rgan-kеchirganlari bolaning bo`lg`usi oilasiga ta’siri",
+        "D": "Oila a'zolarining muayyan rollar doirasida u yoki bu holatlarda o`zligini namoyon etishi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Faqat emotsional hissiyotlarga tayangan er va xotin munosabatlari tobora vaqt o`tishi bilan oqilona hamkorlik va do`stlik, qon-qarindoshlik munosabatlariga aylanib borishini ta’kidlagan olimlarni belgilang",
+        "variantlar": {
+        "A": "Ya.Gozman, K.Xorni",
+        "B": "A.Е. Lichko, E.G. Eydеmillеr",
+        "C": "E.G. Eydеmillеr, V.V. Yustitskiy",
+        "D": "A.A. Stolin, E.G. Eydеmillеr"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Individual psixokorrеksiya qanday vaziyatlarda qo`llanilmaydi?",
+        "variantlar": {
+        "A": "3,7,8",
+        "B": "1,3,5",
+        "C": "2,3,4",
+        "D": "1,2,4"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Individual psixokorrеksiya qanday vaziyatlarda qo`llaniladi?",
+        "variantlar": {
+        "A": "1,2,4,5,6",
+        "B": "2,3,4,5",
+        "C": "3,4,5,6,7",
+        "D": "1,3,5,6,8"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixodrama guruhi to`g`ri ta’riflangan javobni belgilang",
+        "variantlar": {
+        "A": "Bunda mijozga ta'sir ko`rsatadigan hayotiy haqiqiy spеktakllar yoki ba'zi bir vaziyatlar ifodalanadi",
+        "B": "Bunda ishtirokchilar, avvalo, o`z hissiyotlarini anglab, tahlil qilishni o`rganadilar",
+        "C": "Insonlarning o`z ijtimoiy tajribalari bilan mustaqil shug`ullana olishlariga yordam bеradi",
+        "D": "Bunda qatnashuvchilar o`zini odamlar orasida yaxshiroq tushunishlari va xulq-atvorini baholay olishlari shakllantiriladi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi qatorda gеshtalt guruh trеningiga xos xususiyat to`g`ri keltirilgan?",
+        "variantlar": {
+        "A": "Bunda ishtirokchilar, avvalo, o`z hissiyotlarini anglab, tahlil qilishni o`rganadilar",
+        "B": "Bunda qatnashuvchilar o`zini odamlar orasida yaxshiroq tushunishlari va xulq-atvorini baholay olishlari shakllantiriladi",
+        "C": "Insonlarning o`z ijtimoiy tajribalari bilan mustaqil shug`ullana olishlariga yordam bеradi",
+        "D": "Bunda mijozga ta'sir ko`rsatadigan hayotiy haqiqiy spеktakllar yoki ba'zi bir vaziyatlar ifodalanadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Korrеksion mashg`ulot davomida qo`llaniladigan “Uchrashuv guruhlari” treningining mazmuni qaysi javobda to`g`ri berilgan?",
+        "variantlar": {
+        "A": "Insonlarning o`z ijtimoiy tajribalari bilan mustaqil shug`ullana olishlariga yordam bеradi",
+        "B": "Bunda mijozga ta'sir ko`rsatadigan hayotiy haqiqiy spеktakllar yoki ba'zi bir vaziyatlar ifodalanadi",
+        "C": "Bunda ishtirokchilar, avvalo, o`z hissiyotlarini anglab va tahlil qilishni o`rganadilar",
+        "D": "Bunda qatnashuvchilar o`zini odamlar orasida yaxshiroq tushunishlari va xulq-atvorini baholay olishlari shakllantiriladi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’zbekiston Respublikasi Konstituttsiyasining nechanchi bobi oilaga bag`ishlangan?",
+        "variantlar": {
+        "A": "4 bobi",
+        "B": "5 bobi",
+        "C": "6 bobi",
+        "D": "7 bobi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila tarbiyasida bolalarni axloqiy tarbiyasini shakllantirishda qaysi xalq ogzaki ijodi namunasidan foydalanilgan?",
+        "variantlar": {
+        "A": "Maqol",
+        "B": "Tez aytish",
+        "C": "Ertak",
+        "D": "Qo`shiq"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "BMT tomonidan qaysi kun xalqaro oila kuni sifatida elon qilingan?",
+        "variantlar": {
+        "A": "15 may",
+        "B": "10 fevral",
+        "C": "5 avgust",
+        "D": "10 dekabr"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilaning vazifalari to’g`ri ko’rsatilgan qatorni ko’rsating?",
+        "variantlar": {
+        "A": "Reproduktiv, kommunikativ, tarbiya, iqtisodiy",
+        "B": "Kommunikativ, ijtimoiy-iqtisodiy, tarbiya",
+        "C": "Farzand ko’rish, avlodlar davomiyligini ta’minlash",
+        "D": "Kommunikativ, farzand ko’rish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "“Oila Kodeksi” qachon qabul qilingan?",
+        "variantlar": {
+        "A": "1998 yil 30 aprelda",
+        "B": "1997 yil 5 mayda",
+        "C": "1999 yil 1 aprelda",
+        "D": "1999 yil 28 iyunda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Oila pedagogikasi» asarining muallifi kim?",
+        "variantlar": {
+        "A": "O.Xasanboeva",
+        "B": "M.Inomova",
+        "C": "A.Musurmanova",
+        "D": "Tolipov"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bolani o`sib borish jarayonida qaysi ta’sirlar xal qiluvchi rol o`ynaydi?",
+        "variantlar": {
+        "A": "Oila muxiti",
+        "B": "Ota-ona ta’siri",
+        "C": "Atrof muxitdagi munosabatlar",
+        "D": "Kishilar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi fazilatlar asosiy yigitlik fazilatlari hisoblanadi?",
+        "variantlar": {
+        "A": "Mardlik, so`zidan qaytmaslik, do`stga sodiqlik",
+        "B": "Ulfatchilik, dovyuraklik, vafodorlik",
+        "C": "Zuravonlik, mag`rurlik, mansabparastlik",
+        "D": "Kamgaplik, oqillik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qiz bolalarda mujassam fazilatlarni ko`rsating?",
+        "variantlar": {
+        "A": "Xayo-ibolilik, iffatlilik, pokizalik",
+        "B": "Maloxat, xushyorlik, poqizalik",
+        "C": "Andishalik, kamgaplik",
+        "D": "Muloqatchilik, xazilkashlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilaning vazifalari qaysi javobda to`g`ri ko`rsatilgan?",
+        "variantlar": {
+        "A": "4 ta",
+        "B": "2 ta",
+        "C": "6 ta",
+        "D": "5 ta"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`zbekistonda nechanchi yil «Oila yili» deb e’lon qilingan?",
+        "variantlar": {
+        "A": "1998 yil",
+        "B": "1999 yil",
+        "C": "1997 yil",
+        "D": "2000 yil"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada a’zolarini iqtisodiy toifalashdan kelib chiqqan xolda necha turga ajratamiz?",
+        "variantlar": {
+        "A": "2 ta",
+        "B": "4 ta",
+        "C": "6 ta",
+        "D": "5 ta"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Konstituttsiyada nikox ko`rish qiz bolalar necha yosh deb belgilangan?",
+        "variantlar": {
+        "A": "17 yosh",
+        "B": "16 yosh",
+        "C": "15 yosh",
+        "D": "18 yosh"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Konstituttsiyada nikox qurish o`gil bolalar necha yosh deb belgilangan?",
+        "variantlar": {
+        "A": "18 yosh",
+        "B": "16 yosh",
+        "C": "17 yosh",
+        "D": "15 yosh"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`zbekistonda kam bolali oilalar deb, necha farzanddan tashkil topgan oilalarni aytamiz?",
+        "variantlar": {
+        "A": "1 farzand",
+        "B": "2 farzand",
+        "C": "3 farzand",
+        "D": "4 farzand"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`zbekistonda ko`p bolali oilalar deb, necha farzanddan tashkil topgan oilalarni aytamiz?",
+        "variantlar": {
+        "A": "3 farzand",
+        "B": "2 farzand",
+        "C": "1 farzand",
+        "D": "4 farzand"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila va maktab xamkorligi necha shaklda olib boriladi?",
+        "variantlar": {
+        "A": "3-shakl",
+        "B": "2-shakl",
+        "C": "1 shakl",
+        "D": "4-shakl"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada bolalarni tarbiyalash oilaning qaysi vazifasiga kiradi?",
+        "variantlar": {
+        "A": "Tarbiyaviy",
+        "B": "Iqtisodiy",
+        "C": "Regulyativ",
+        "D": "Reproduktiv"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilani boshqarish oilaning qaysi vazifasiga kiradi?",
+        "variantlar": {
+        "A": "Regulyativ",
+        "B": "Tarbiyaviy",
+        "C": "Iqtisodiy",
+        "D": "Reproduktiv"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada nasl qoldirish oilaning qaysi vazifasiga kiradi?",
+        "variantlar": {
+        "A": "Reproduktiv",
+        "B": "Tarbiyaviy",
+        "C": "Regulyativ",
+        "D": "Iqtisodiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada iqtisodiy tarbiyani olib borishda amal qilinadigan tamoyillar nechta?",
+        "variantlar": {
+        "A": "6 ta",
+        "B": "2 ta",
+        "C": "3 ta",
+        "D": "5 ta"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada yoshlarni oilaviy hayotga tayyorlashda qaysi tarbiya turi birinchi o`rinda turadi?",
+        "variantlar": {
+        "A": "Jinsiy",
+        "B": "Jismoniy",
+        "C": "Axloqiy",
+        "D": "Estetik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Nikox tuzishni shartlari qaysi javobda to`g`ri ko`rsatilgan?",
+        "variantlar": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Nikoxni ajratishning qanday yo’llari mavjud?",
+        "variantlar": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "A.Fitratning «Oila» nomli asari qachon yozilgan?",
+        "variantlar": {
+        "A": "1916 yil",
+        "B": "1917 yil",
+        "C": "1918 yil",
+        "D": "1919 yil"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Respublikamizda «Oila» ilmiy-amaliy markazi qachon tashkil etildi?",
+        "variantlar": {
+        "A": "1998 yil",
+        "B": "1999 yil",
+        "C": "1997 yil",
+        "D": "2000 yil"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila huquq asosiy aqidalari nechta?",
+        "variantlar": {
+        "A": "9",
+        "B": "8",
+        "C": "10",
+        "D": "7"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bola kamoliga ta’sir etadigan tashqi voqealarning yig’indisi deganda nima tushuniladi?",
+        "variantlar": {
+        "A": "Ta’lim",
+        "B": "Tarbiya",
+        "C": "Muhit",
+        "D": "Ma’lumot"
+        },
+        "javob": "C"
+    },
+    {
+        "savol": "Bolalarni tejamkorlikka o’rgatuvchi tarbiya turi?",
+        "variantlar": {
+        "A": "Iqtisodiy tarbiya",
+        "B": "Jismoniy tarbiya",
+        "C": "Mexnat tarbiyasi",
+        "D": "Axloqiy tarbiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Yoshlarni nikoxdan oldin tibbiy kurikdan o`tkazish bo`yicha Qaror qachon ishlab chiqildi?",
+        "variantlar": {
+        "A": "1999 may",
+        "B": "2000 avgust",
+        "C": "2002 sentabr",
+        "D": "2003 avgust"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`zbekistonda nechanchi yil “Sog`lom avlod” yili deb elon qilingan?",
+        "variantlar": {
+        "A": "1999 yil",
+        "B": "2000 yil",
+        "C": "2002 yil",
+        "D": "2003 yil"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Konstitutsiyamizning nechanchi bobi oilaga bag’ishlangan?",
+        "variantlar": {
+        "A": "14-bobi",
+        "B": "13-bobi",
+        "C": "10-bobi",
+        "D": "11-bobi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "”Aql insonlarning piri kamoli, najoti, murshidi yagonasidir” kimning fikrlari?",
+        "variantlar": {
+        "A": "A.Avloniy",
+        "B": "Fitrat",
+        "C": "Bexbudiy",
+        "D": "M.Abdurashidxonov"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila o`z funksiyalarini muvofaqiyatli bajarishi nimaga ta’sir qiladi?",
+        "variantlar": {
+        "A": "Jamiyat sog`lomligiga",
+        "B": "Ishlab chiqarishga",
+        "C": "Faqat oilaviy munosabatga",
+        "D": "Faqat iqtisodiyotga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila a’zolari o`rtasidagi o`zaro munosabatlarini boshqarish tizimini oilaning qaysi funksiyasi taminlaydi?",
+        "variantlar": {
+        "A": "Regulyativ",
+        "B": "Reproduktiv",
+        "C": "Regulyativ",
+        "D": "Iqtisodiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "“Felitsite” italyanchadan olingan so’z bo’lib qanday ma’noni bildiradi?",
+        "variantlar": {
+        "A": "Baxt",
+        "B": "Oila",
+        "C": "Nikoh",
+        "D": "Farzand"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "“Bolaga muhabbat, bolaga diqqat – e’tiborni Rossiyaliklar sharq xalqlaridan o‘rganishlari kerak” ushbu fikr kimga tegishli?",
+        "variantlar": {
+        "A": "N.K.Krupskiy",
+        "B": "Ushenskiy",
+        "C": "A.Avloniy",
+        "D": "Beruniy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bola tarbiyasini jamiyat o’z ixtiyoriga olish tarbiya jarayonidagi barcha zarur ishlarni davlat bajarilishi lozim degan g`oyani kimlar ilgari surgan?",
+        "variantlar": {
+        "A": "Aflotun va Arastu",
+        "B": "Geradat va Arastu",
+        "C": "Safokl va Aflotun",
+        "D": "Ibn Sino va Farobiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ma’naviy-axloqiy barkamol insonni shakllantirish oid g`oyalar, fikrlar aks etgan “Tadbiri al-manozil” asari muallifi kim?",
+        "variantlar": {
+        "A": "Ibn Sino",
+        "B": "Beruniy",
+        "C": "Muso-al Xorazmiy",
+        "D": "Yusuf xos Xojib"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi qatorda Alisher Navoiyning oilada bola tarbiyasiga oid fikrlari to’g`ri ko’rsatilgan?",
+        "variantlar": {
+        "A": "Jamiyatning yetukligi, uning taqdiri va kelajagi yoshlar kamolati bilan bog`liqdir, shunga ko’ra bola tarbiyasi ota-onalar oldida turgan olijanob vazifadir” - deydi",
+        "B": "“Bola tarbiyasida talabchanlik bilan mehribonlikni birga olib borish lozim” - deydi",
+        "C": "Bola tarbiyasini murakkab jarayon deb ta’kidlab o’tadi",
+        "D": "Oilada bolani mehnatsevarligiga alohida e’tibor qaratadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "“Oila jamiyatning asosiy bo’g`inidir hamda jamiyat davlat muhofazasida bo’lish huquqiga ega” yuqoridagi jumlalar O’zbekiston Respublikasi Konstituttsiyasining nechanchi moddasida ko’rsatib o’tilgan?",
+        "variantlar": {
+        "A": "63-moddasida",
+        "B": "66-moddasida",
+        "C": "65-moddasida",
+        "D": "64-moddasida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "To’y hashamlar, oilaviy tantanalar, ma’raka va marosimlarni, marhumlarni xotirasiga bag`ishlangan tadbirlarni o`tkazishni tartibga solish to’g`risida”gi farmoni qachon qabul qilindi?",
+        "variantlar": {
+        "A": "1998 yil 28 oktabr",
+        "B": "1997 yil 29 avgust",
+        "C": "1999 yil 1 parel",
+        "D": "2000 yil 3 mart"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Hozirgi kunda yoshlarni o’z xohishlariga binoan tibbiy ko’rikdan o’tkazish Oila Kodeksini nechanchi moddasida ta’kidlab o’tilgan?",
+        "variantlar": {
+        "A": "17 moddasida",
+        "B": "18 moddasida",
+        "C": "19 moddasida",
+        "D": "16 moddasida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila tarbiyasida bolalarni so`zlarni to`gri talaffoz qilishga, ma’nolarni anglashga o`rgatganda qaysi xalq ogzaki janrlaridan foydalanilgan?",
+        "variantlar": {
+        "A": "Tez aytish",
+        "B": "Maqol",
+        "C": "Ertak",
+        "D": "Qo`shiq"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Sen adab xunar va donishni farzandga o`zingdan meros qilgil, toki uning xaqqin bajo kelturmush» deyilgan ibora qaysi mutafakkir asariga mansub?",
+        "variantlar": {
+        "A": "Kaykovus",
+        "B": "Ibn Sino",
+        "C": "Farobiy",
+        "D": "A.Navoiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oiladagi axloqiy, jismoniy, aqliy tarbiyadan asosiy maqsad nima?",
+        "variantlar": {
+        "A": "Komil insonni tarbiyalash",
+        "B": "Bo`lajak oila boshligini tarbiyalash",
+        "C": "Vatan ximoyachisini tarbiyalash",
+        "D": "Shaxsni tarbiyalash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bolaning yetuklikka erishish davrini ko`rsating?",
+        "variantlar": {
+        "A": "14 yoshdan 18 yoshgacha",
+        "B": "10 yoshdan 14 yoshgacha",
+        "C": "7 yoshdan 10 yoshgacha",
+        "D": "12 yoshdan 16 yoshgacha"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Axloqiy tarbiya bilan egizak hisoblanadigan tarbiya turi qaysi?",
+        "variantlar": {
+        "A": "Estetik tarbiya",
+        "B": "Iqtisodiy tarbiya",
+        "C": "Aqliy tarbiya",
+        "D": "Jismoniy tarbiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Ota donoligi bolalar uchun saboqdir» degan fikrni bildirib o’tgan alloma?",
+        "variantlar": {
+        "A": "Demokrit",
+        "B": "Aristotel",
+        "C": "Platon",
+        "D": "Menandr"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Oila – maktab – maxalla xamkorligi» Kontseptsiyasi nechanchi yil ishlab chiqilgan?",
+        "variantlar": {
+        "A": "1993 yil",
+        "B": "1995 yil",
+        "C": "1996 yil",
+        "D": "1999 yil"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Insoning ma’naviy va jismoniy intilishi, extiyojlari o`zaro o`zviy birikib ketgan yuksak axloqiy estetik tuyg`u bu …",
+        "variantlar": {
+        "A": "Sevgi",
+        "B": "Ortoqlik",
+        "C": "Muxabbat",
+        "D": "Do`stlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Monogam oila deb qanday oilaga aytamiz?",
+        "variantlar": {
+        "A": "Ota-ona va farzanddan tashkil topgan oila",
+        "B": "Ota-onadan tashkil topgan oila",
+        "C": "Ota va farzanddan tashkil topgan oila",
+        "D": "Ona va farzanddan tashkil topgan oila"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Yosh oilalar bilan ishlash «Oila - maxalla - maktab xamkorligi» Kontseptsiyasining nechanchi bosqichida amalga oshiriladi?",
+        "variantlar": {
+        "A": "1-bosqich",
+        "B": "2-bosqich",
+        "C": "3-bosqich",
+        "D": "4-bosqich"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’smirlik davri «Oila - maxalla - maktab xamkorligi» Kontseptsiyasining nechanchi bosqichida amalga oshiriladi?",
+        "variantlar": {
+        "A": "4-bosqich",
+        "B": "1-bosqich",
+        "C": "2-bosqich",
+        "D": "3-bosqich"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kichik maktab yosh davri «Oila - maxalla - maktab xamkorligi» Kontseptsiyasining nechanchi bosqichida amalga oshiriladi?",
+        "variantlar": {
+        "A": "3-bosqich",
+        "B": "1-bosqich",
+        "C": "2-bosqich",
+        "D": "4-bosqich"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’spirin davri «Oila - maxalla - maktab xamkorligi» Kontseptsiyasining nechanchi bosqichida amalga oshiriladi?",
+        "variantlar": {
+        "A": "5-bosqich",
+        "B": "1-bosqich",
+        "C": "2-bosqich",
+        "D": "3-bosqich"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Uzoq zamonlardan beri avlodan-avlodga o`tib, davom etib kelayotgan axloq mezonlari, urf-odatlar, qarashlar nima deb ataladi?",
+        "variantlar": {
+        "A": "An’ana",
+        "B": "Qadriyat",
+        "C": "Urf-odat",
+        "D": "Marosim"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilaga ta’rif qaysi javobda to`g`ri ko`rsatilgan?",
+        "variantlar": {
+        "A": "Ikki yoshni qalb xohishi, muxabbati asosida qurilgan qonuniy ittifoqi",
+        "B": "Oila ikki shaxsni birgalikdagi yashashi",
+        "C": "Oila jamiyatni bo`g`ini",
+        "D": "Ikki yoshni sevgisi asosida qurilgan ittifoqi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila pedagogikasi fani qaysi fanlar bilan aloqada shakllanadi?",
+        "variantlar": {
+        "A": "Tarix, psixologiya, fiziologiya, anatomiya, iqtisod, demografiya, sotsiologiya",
+        "B": "Tarix, psixologiya, fiziologiya, anatomiya, kimyo, sotsiologiya",
+        "C": "Tarix, psixologiya, fiziologiya, anatomiya, fizika",
+        "D": "Iqtisod, demografiya, sotsiologiya, astronomiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ota-onalarga pedagogik bilim berish xamkorlikni qaysi shakliga kiradi?",
+        "variantlar": {
+        "A": "Ommaviy shakli",
+        "B": "Yakka tartibdagi ish shakli",
+        "C": "Gurux tarzidagi shakli",
+        "D": "Individual shakli"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila pedagogikasi fanini fan sifatida rivojlanish taraqqiyotini qaysi fan bilan aloqada o`rganamiz?",
+        "variantlar": {
+        "A": "Tarix",
+        "B": "Psixologiya",
+        "C": "Fiziologiya",
+        "D": "Demografiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila tarbiyasida bolani xarakterini, o`ziga xos va yosh xususiyatlarini hisobga olib tarbiyalashda oila pedagogikasi qaysi fan bilan aloqada bo`ladi?",
+        "variantlar": {
+        "A": "Psixologiya",
+        "B": "Tarix",
+        "C": "Fiziologiya",
+        "D": "Demografiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila bolani to`g`ri rivojlanishini qaysi fan bilan aloqada o`rganamiz?",
+        "variantlar": {
+        "A": "Fiziologiya",
+        "B": "Tarix",
+        "C": "Psixologiya",
+        "D": "Demografiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Axolining ko`payishi va kamayishini qaysi fan o`rganadi?",
+        "variantlar": {
+        "A": "Demografiya",
+        "B": "Tarix",
+        "C": "Psixologiya",
+        "D": "Fiziologiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Tadbir al - manozil» asarining muallifi kim?",
+        "variantlar": {
+        "A": "Ibn Sino",
+        "B": "Al Beruniy",
+        "C": "Farobiy",
+        "D": "A.Navoiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Navodirul vaqoe» asarining muallifi kim?",
+        "variantlar": {
+        "A": "Donish",
+        "B": "Ibn Sino",
+        "C": "Al Beruniy",
+        "D": "Farobiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Turkiy guliston yo-xud axloq» asarining muallifi kim?",
+        "variantlar": {
+        "A": "A.Avloniy",
+        "B": "Ibn Sino",
+        "C": "Al Beruniy",
+        "D": "A.Navoiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila pedagogikasining predmeti nima?",
+        "variantlar": {
+        "A": "Oila sharoiti, muxiti, a’zolari tadqiq qilish",
+        "B": "Oila",
+        "C": "Bolalarni tarbiyalash",
+        "D": "Ota – onani tarbiyalash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada bolalarda tabiatga muxabbat, jonivorlarga yaxshi munosabat qaysi tarbiya turi asosida shakllantiriladi?",
+        "variantlar": {
+        "A": "Ekologik tarbiya",
+        "B": "Axloqiy tarbiya",
+        "C": "Mexnat tarbiyasi",
+        "D": "Nafosat tarbiyasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada bolalarda tejamkorlik, uy - ro`zg`or yuritish, oila budjeti qaysi tarbiya turi asosida tushuntiriladi?",
+        "variantlar": {
+        "A": "Iqtisodiy tarbiya",
+        "B": "Axloqiy tarbiya",
+        "C": "Ekologik tarbiya",
+        "D": "Mexnat tarbiyasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Maktabning oila bilan olib boradigan gurux tarzidagi ish shakliga nimalar kiradi?",
+        "variantlar": {
+        "A": "Ota-onalar ko`mitasi",
+        "B": "Ota-onanini maktabga taklif etish",
+        "C": "Ota-onalar majlisi",
+        "D": "Ochik eshiklar kuni"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Sinf raxbarining ota-onalarni maktabga taklif etishi, oilalarga tashrifi, ota-onaga maslahat berishi xamkorlikning qaysi shaklga mansubdir?",
+        "variantlar": {
+        "A": "Yakka tartibdagi shakli",
+        "B": "Ommaviy shakli",
+        "C": "Gurux tarzidagi shakli",
+        "D": "Frantal shakli"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`z asarida o`zining nasli-nasabi bilan maqtanib yurgan, bilim va xunar egallamay ota-onasining molu-mulkiga ishonib yurgan yoshlarni, xosil bermaydigan daraxtga qiyoslaydi. Bu mutafakkir kim?",
+        "variantlar": {
+        "A": "A.Donish",
+        "B": "Ibn Sino",
+        "C": "Al Beruniy",
+        "D": "A.Avloniy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bir-birini sevgan va nikox yoshiga yetgan erkak va ayolning umuminsoniy qadriyatlar an’analarga asoslangan, bola tarbiyasiga yo`naltirilgan o`zaro shaxsiy nomulkiy va mulki huquq va majburiyatlarni keltirib chikaridagan qonun asosida oilani yaratish maqsadida o`zaro kelishilgan, butun umrga mo`ljallangan ittifoq nima deb yuritiladi?",
+        "variantlar": {
+        "A": "Nikox",
+        "B": "Oila",
+        "C": "Qadriyat",
+        "D": "Birgalikda yashash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Xar bir bola oilada yashashi va tarbiyalanishi, o`z ota-onasini bilishi, ularning g`amxo`rligidan foydalanishi ular bilan yashash huquqiga ega» O`zbekiston Respublikasining Konstituttsiyasining nechanchi moddasida ko`rsatilgan?",
+        "variantlar": {
+        "A": "65 modda",
+        "B": "62 modda",
+        "C": "60 modda",
+        "D": "64 modda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kaykovusning ta’lim-tarbiya oid asarining nomi?",
+        "variantlar": {
+        "A": "«Qobusnoma»",
+        "B": "«Xibatul xaqoyiq»",
+        "C": "«Kuntadg`u bilig»",
+        "D": "«Siyosatnoma»"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada o`yinchoqlarga bolalar sog`ligini e`tiborga olganda qanday talab qo`yiladi?",
+        "variantlar": {
+        "A": "Gigienik talab",
+        "B": "Pedagogik talab",
+        "C": "Badiiy talab",
+        "D": "Psixologik talab"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Inson huquqlari Umumjahon Deklaratsiyasining nechanchi moddasida nikoxdan o`tish huquqi o`z aksini topgan?",
+        "variantlar": {
+        "A": "16-modda",
+        "B": "15-modda",
+        "C": "18-modda",
+        "D": "17-modda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Yaxshi xotin oilani davlati va baxti, xusnli bo`lsa ko`ngil ozig`i, xushmuomala bo`lsa jon ozig`i, oqila bo`lsa ro`zg`orda tartib-intizom bo`ladi, beandisha bo`lsa kungil ozor chekadi, yomonlik axtaruvchi bo`lsa, rux azoblanadi, mayxur bo`lsa uy obodligi yuqoladi, aqlsiz bo`lsa oila rasvo buladi» deb qaysi mutafakkir aytib utgan?",
+        "variantlar": {
+        "A": "A.Navoiy",
+        "B": "Ibn Sino",
+        "C": "Al. Beruniy",
+        "D": "A.Avloniy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bolalar soniga ko`ra oilalar qanday turkumlashtiriladi?",
+        "variantlar": {
+        "A": "Kam bolali va ko`p bolali oilalar",
+        "B": "Kam bolali oilalar",
+        "C": "Ko`p bolali oilalar",
+        "D": "Bolasiz oilalar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bo`g`inlar soniga ko`ra oilalar qanday turkumlashtiriladi?",
+        "variantlar": {
+        "A": "Ota-ona, keksa avlod va farzanddan tashkil topgan oilalar",
+        "B": "Ota-onadan va keksa avlod tashkil topgan oilalar",
+        "C": "Ota-ona va farzanddan tashkil topgan oilalar",
+        "D": "Farzandlardan tashkil topgan oilalar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila pedagogikasining ob’ekti nima?",
+        "variantlar": {
+        "A": "Oila",
+        "B": "Oila sharoiti, muxiti",
+        "C": "Ota–ona",
+        "D": "Ota-ona va qarindoshlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ibn Sino bola tarbiyasini nimadan boshlash lozim deb ta’kidlagan?",
+        "variantlar": {
+        "A": "Ism qo`yishdan",
+        "B": "Ta`lim berishdan",
+        "C": "Tarbiyalashdan",
+        "D": "O`qishni o`rgatishdan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilani ma’naviy, iqtisodiy qo`llab-quvvatlash, ayoli va farzandini tashvishiga sherik bo`lish, oilaga soya solayotgan xavf-xatarga qalqon bo`lish, oila a’zolariga gamxor bo`lish oilada kimning zimmasidagi vazifa hisoblanadi?",
+        "variantlar": {
+        "A": "Erkakning vazifasi",
+        "B": "Ayolning vazifasi",
+        "C": "Farzandni vazifasi",
+        "D": "Ota-onaning vazifasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oilada farzand tarbiyasi bilan shug‘ullanish, ularni oq tarab, oq yuvish, mexmon kutish, ovqat pishirish, oila a’zolarini kuzatib-kutib olish kimning zimmasidagi vazifa hisoblanadi?",
+        "variantlar": {
+        "A": "Ayolning vazifasi",
+        "B": "Erkakning vazifasi",
+        "C": "Farzandni vazifasi",
+        "D": "Ota-onaning vazifasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Tarbiya biz uchun - yo xayot, yo mamot, yo najot – yo xalokat, yo saodat – yo falokat masalasidir» deb qaysi mutafakkir tarbiyaga ta’rif bergan?",
+        "variantlar": {
+        "A": "A.Avloniy",
+        "B": "Ibn Sino",
+        "C": "Al Beruniy",
+        "D": "A.Navoiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ota-onalarni o`z xayotlari, turmush tarzlari, bola shaxsida ilmiy dunyoqarash asoslar, ma’naviy, ma’rifiy, nafosat, mexnat va boshqa ijtimoiy omillarni shakllantirish maqsadida tizimli ta’sir ko`rsatish jarayonini nima deb ataymiz?",
+        "variantlar": {
+        "A": "Oila tarbiyasi",
+        "B": "Tarbiya",
+        "C": "Ta’lim",
+        "D": "Jamoatchilik tarbiyasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tabii va ijtimoiy xayotda namoyon bo’ladigan, kishilar qadrlaydigan va ular manfaatli, foydli, ijobiy ahamiyatli, tabiiy-individual ijtimoiy ehtiyojlarni qondirishga xizmat qiladigan moddiy-iqtisodiy, ma’naviy–madaniy, mavkuraviy siyosiy omillar yig`indisi nima deb ataladi?",
+        "variantlar": {
+        "A": "Qadriyat",
+        "B": "Urf-odat",
+        "C": "An’ana",
+        "D": "Marosim"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ibn Sino bola tarbiyasida kimning ro`lini aloxida ta’kidlaydi?",
+        "variantlar": {
+        "A": "Onaning",
+        "B": "Otaning",
+        "C": "Maxallaning",
+        "D": "Davlatning"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Insoniyat ma’naviy – madaniyat ko’rinishlardan ijtimoiy ong shakllaridan biri bo’lib, u kishilarning tarixan tarkib topgan xulq – atvorlari, yurish-turushlarni ifodalaydigan, ularning bir-biriga jamiyatga munosabatni aks ettiradigan muayyan qoidalar yig`indisi nima deb ataladi?",
+        "variantlar": {
+        "A": "Qadriyat",
+        "B": "Axloq",
+        "C": "Urf-odat",
+        "D": "An’ana"
+        },
+        "javob": "B"
+    },
+    {
+        "savol": "Tarbiya - bu...",
+        "variantlar": {
+        "A": "Buyuk maqsad sari boshlash",
+        "B": "Axloqiy sifatlarini shakllantirish",
+        "C": "Bolani har tomonlama kamol toptirish",
+        "D": "Ta’lim - tarbiya berish"
+        },
+        "javob": "C"
+    },
+    {
+        "savol": "Insoniy go’zal sifatlardan bir qatorda joylashgan 3 tasini sanab bering?",
+        "variantlar": {
+        "A": "Iymon, insof, diyonat",
+        "B": "Adovat, lafiz, mexr g’arazgoy",
+        "C": "Aql, burch",
+        "D": "Muloyimlik, kamtarlik, chaqimchi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Shaxsning asosiy sifatlari asosan qaerda tarkib topadi?",
+        "variantlar": {
+        "A": "Oilada",
+        "B": "Maktabda",
+        "C": "Maktabgacha ta’lim muassasalarida",
+        "D": "Maktabdan tashqari muassasalarda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Butun musulmon mamlakatlaridagi kabi bizda xam yaqin o’tmishimizgacha tarbiyaning asosi qilib qanday manbaa hisoblangan?",
+        "variantlar": {
+        "A": "Xalq og’zaki ijodi",
+        "B": "Xadislar",
+        "C": "Dostonlar",
+        "D": "Ibratli so’zlar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bola tarbiyasi oilada shakllanishi va ota-onaning vazifasi degan g`oyani kimlar ilgari surgan?",
+        "variantlar": {
+        "A": "Ibn Sino va Farobiy",
+        "B": "Aflotun va Arastu",
+        "C": "Geradat va Arstu",
+        "D": "Safokl va Aflotun"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila va oilaviy munosabatlar ustivor masalalar ekanligini kim ta’kidlab o`tgan?",
+        "variantlar": {
+        "A": "I.Karimov",
+        "B": "A.Avloniy",
+        "C": "Beruniy",
+        "D": "Ibn Sino"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "“Oila haqida gapirar ekanmiz, avvalambor oila hayotning abadiyligini avlodlarning davomiyligini taminlaydigan… tarbiya o`chog`i ekanini tan olishimiz darkor” fikr kimga tegishli?",
+        "variantlar": {
+        "A": "I.Karimov",
+        "B": "A.Avloniy",
+        "C": "Behbudiy",
+        "D": "A.Fitrat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "”Oila bu-tabiatning shoh asarlaridan biri“ fikr kimniki?",
+        "variantlar": {
+        "A": "Santayona",
+        "B": "Karimov",
+        "C": "Gegel",
+        "D": "V.Karimova"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "“Oila” so`zi arabchadan olingan bo`lib qanday ma`noni bildiradi?",
+        "variantlar": {
+        "A": "Ayolmand",
+        "B": "Nikoh",
+        "C": "Qo`shilish",
+        "D": "Ayol"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Oila a’zolarining jinsiy emotsional faoliyatini ruhiy-jismoniy quvvatini yana qayta tiklash funksiyasi qaysi?",
+        "variantlar": {
+        "A": "Relaksatsiya",
+        "B": "Kommunikativlik",
+        "C": "Regulyativ",
+        "D": "Iqtisodiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik texnologiya nima?",
+        "variantlar": {
+        "A": "ta’lim texnologiyasi",
+        "B": "ta’limot texnologiyasi",
+        "C": "ish texnologiyasi",
+        "D": "bilim texnologiyasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’lim tizimida jiddiy yangilanishga sabab bo’lgan O’zbekiston Respublikasining «Ta’lim to’g’risida»gi qonuning qabul qilinishi",
+        "variantlar": {
+        "A": "1997 yil 29 avgustda",
+        "B": "1993 yil 1 iyunda",
+        "C": "1992 yil 2 iyulda",
+        "D": "1992 yil 29 avgustda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Axborotli texnologiya nima?",
+        "variantlar": {
+        "A": "pedagogik texnologiyaning tarkibiy qismi",
+        "B": "nazorat turlari (joriy, oraliq, yakuniy)",
+        "C": "o’zaro ta’sirlar",
+        "D": "pedagogikada monitoring"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik tizim nimalardan iborat?",
+        "variantlar": {
+        "A": "pedagogik jarayonning obьektlari va sub’ektlari, shakl - usullari, ular o’rtasidagi munosabatlar, o’zaro ta’sirlar hamda ularni boshqarishdan",
+        "B": "o’quvchilarning bilish faoliyatini rivojlantirish",
+        "C": "gaplarni yozib, saqlab olish, ijodiy yondashuv, bilim berishdan",
+        "D": "tankidiy-ijodiy yondashuv, o’zaro ta’sirlar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quv jarayoni nimalardan iborat?",
+        "variantlar": {
+        "A": "ta’limning maqsadi va mazmuni, baholash, o’qish-o’qitish",
+        "B": "matnli belgi, ovozli belgi",
+        "C": "harakatlarni, shakllar va chizuvlar",
+        "D": "ishchi fazo, yordamchi vositalar paneli"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik texnologiya usulining umumiy tuzilmasi nimalardan iborat?",
+        "variantlar": {
+        "A": "predmet bo’yicha maqsad hamda vazifalar tizimini ishlab chiqish, ta’lim maqsadlarini nazorat (test) topshiriqlariga aylantirish",
+        "B": "o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish koidalari",
+        "C": "o’zaro ta’sirlar, pedagogikada monitoring",
+        "D": "baho shkalasi o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish qoidalari"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogning umumiy madaniyati nimalardan iborat?",
+        "variantlar": {
+        "A": "Bilimi, ishonchi, qobiliyati va xulqi",
+        "B": "Ijtimoiy madaniyat",
+        "C": "Kasbiy ahamiyatli madaniyat",
+        "D": "Kasbiy faoliyatda yetukligi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagog uchun eng zarur nutq madaniyatini belgilang?",
+        "variantlar": {
+        "A": "Nutqning grammatik to’g’riligi, uning leksik boyligi, aniq va ravshan ifodalanganligi",
+        "B": "Tanqidiy nuqtai nazar, o’z fikrini himoya qilish",
+        "C": "Keng fikrlilik, tinglovchini zeriktirmaydigan muloqot o’rnatish",
+        "D": "Tinglay olish, qo’llab-quvvatlash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Shaxs shakllanishining asosini nima tashkil etadi?",
+        "variantlar": {
+        "A": "Murakkab, ko’p qirrali, ko’p sifatlarga ega bo’lgan taxmindir",
+        "B": "Sodda, ravon, o’z tamoyillari va shakllariga ega bo’lgan ta’limdir",
+        "C": "Didaktik tadqiqotlar o’qitishni didaktik jarayon sifatida o’rganadi",
+        "D": "Ta’lim mazmunida yuz berayotgan barcha o’zgarishlarni hisobga oladi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Texnologiyalashtirish nima?",
+        "variantlar": {
+        "A": "Ob’ektiv jarayon bo’lib, ta’lim evolyutsiyasining yangi vazifalarini sifatli hal qilish uchun —tayyorgarlik davri",
+        "B": "Ta’lim evolyutsiyasini amalga oshirish",
+        "C": "Ta’lim evolyutsiyasining vazifalar davri",
+        "D": "Ob’ektiv jarayonida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Texnologiya tushunchasi nechanchi yillarda kirib kelgan?",
+        "variantlar": {
+        "A": "60 yillarda",
+        "B": "30 yillarda",
+        "C": "40 yillarda",
+        "D": "70 yillarda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "1992 yilda qabul qilingan ta’lim tizimidagi o’quv jarayoniga oid kamchiliklardan biri, bu…",
+        "variantlar": {
+        "A": "O’quv jarayonining bilim darajasi o’rtacha bo’lgan o’quvchilarga mo’ljallanganligi",
+        "B": "Yuqori malakali pedagog kadrlarning yetishmasligi, o’quv-uslubiy materiallarning kamligi",
+        "C": "O’qituvchi, pedagog va tarbiyachilarning aksariyat qismining bilim va kasb saviyasining pastligi",
+        "D": "O’quv jarayonining moddiy-texnika va axborot bazasining yetarli emasligi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining pedagogik faoliyati turlari - bu ...",
+        "variantlar": {
+        "A": "Konstruktiv, tadqiqotchilik, kommunikativ, tashkilotchilik",
+        "B": "Ta’lim beruvchi, tarbiyalovchi, rivojlantiruvchi",
+        "C": "O’quvchi faoliyatini tashkil etish va boshqarish",
+        "D": "Shakllantiruvchi va rivojlantiruvchi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’lim mazmunini tanlash tamoyillari nechta?",
+        "variantlar": {
+        "A": "6",
+        "B": "5",
+        "C": "3",
+        "D": "2"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Xalq ta’limi tizimi jarayonini boshqaruvchi rahbar xodimlar, o’qituvchi-tarbiyachilar shaxsining g’oyaviy-siyosiy sifatlari qanday bo’lmog’i kerak?",
+        "variantlar": {
+        "A": "G’oyaviy-siyosiy e’tiqodli, kasbiy-ixtisosiy xislatlarga, xissiy va yuksak axloqiy fazilatlarga tashkilotchilik qobiliyatlariga ega bo’lgan",
+        "B": "G’oyaviy-siyosiy e’tiqodli, kommunikativlik qobiliyatiga, sog’lom turmush tarziga ega bo’lgan, sahovatli, sabr-toqatli shaxs bo’lmog’i kerak",
+        "C": "G’oyaviy-siyosiy e’tiqodli ijtimoiy faol, dilkash, ma’naviy yuksak, mustahkam irodaga ega bo’lgan kasbiga sodiq, nazokatli, samimiy, o’z kasbini sevadigan shaxs bo’lishi kerak",
+        "D": "G’oyaviy-siyosiy e’tiqodli, axloqiy fazilatlarga, tashkilotchilik qobiliyatlariga ega bo’lgan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kasbiy-ixtisosiy xislatlarga qanday xislatlar kiradi?",
+        "variantlar": {
+        "A": "Kasbiy yetuklik, bilimdonlik, aqlning tanqidiyligi, axborotlarni tezlikda ilmiy tahlil qila bilish, pedagogik ilmiy tadqiqot ishlarini o’tkazishga moyillik",
+        "B": "Andishalilik, ibratlilik, saxovatlilik, sabr-toqatlilik",
+        "C": "Bag’rikenglik, samimiyatlilik, yuksak xis-tuyg’ularga egalik",
+        "D": "Faollik, diqqatlilik, dilkashlik, emotsionallik, uyushqoqlik, xolislik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining xissiy va axloqiy fazilatlari",
+        "variantlar": {
+        "A": "Vatanparvarlik, vijdonlilik, hulq madaniyati va odobi, o’zini kamol toptirish va bilimga chanqoqlik, o’zini tuta bilish",
+        "B": "Andishalilik, ibratlilik, psixologik nazokat, aqliy salohiyat, qiziquvchanlik",
+        "C": "Bag’rikenglik, tashkilotchilik, emotsional barqarorlik, empatiyaga moyillik",
+        "D": "Iymon-e’tiqodlilik, aql-zakovat, mantiqiy salohiyat, shaxsiy motivatsiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Maxsus qobiliyatlarga kiruvchi sifatlar qaysi qatorda aniq ko’rsatilgan",
+        "variantlar": {
+        "A": "Tashkilotchilik, nutqiy qobiliyat, sezgirlik, muomila madaniyati, diqqatni yo’naltirish",
+        "B": "Xudoga ishonish, beg’arazlik, andishalilik, sahovatlilik, sezgirlik",
+        "C": "Amaliy aql-zakovat, ibratlilik, nazokatlilik, ijtimoiy burchni yaxshi anglash, kasbga sadoqatlilik",
+        "D": "Pedagogik faoliyatga moyillik, nutqiy mahorat, nazokatlilik, ijtimoiy faollik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tashkilotchilikdagi individual farqlarga qanday sifatlar kiradi",
+        "variantlar": {
+        "A": "Psixologik tanlovchanlik, amaliy aql-zakovat, shaxsiy motivatsiya va individual ish uslubi, tashkilotchilikka uzluksiz moyillik, psixologik nazokat",
+        "B": "Safarbarlik, diqqatni yo’naltira bilish, sezgirlik, vaziyatni darhol tahlil eta bilish, o’z fikrini ifodalay olish",
+        "C": "Umummadaniy va kasbkor ma’lumotlilik, pedagogik vaziyatni zudlik bilan o’rganish, baholash, shaxsiy faoliyatni tashkil eta bilish",
+        "D": "Nufuzli qobiliyat, pedagogik ma’lumot ustasi bo’lishi, o’quvchilarga pedagogik ta’sir ko’rsatish usullarini yaxshi bilishi, muloqot madaniyatiga egalik, yumor hissi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchilik kasbini egallash nimadan boshlanadi, u qanday kishi bo’lmog’i kerak?",
+        "variantlar": {
+        "A": "O’qituvchilik vatanga muhabbatdan boshlanadi, u o’z xalqining muxtor vakili, buyuk g’oyalar uchun murosasiz kurashchi bo’lishi kerak",
+        "B": "O’qituvchilik pedagogik-psixologik bilimlarni puxta egallashdan boshlanadi, u bolalarni jon-dilidan sevuvchi kishi bo’lmog’i kerak",
+        "C": "Yangi pedagogik tafakkurni egallashdan boshlanadi, u barkamol inson bo’lmog’i kerak",
+        "D": "Pedagogik, psixologik va uslubiy bilim, malakalarni egallashdan boshlanadi, u komil inson bo’lmog’i kerak"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Hozirgi kunda umumiy o’rta ta’lim maktabi, o’rta maxsus va kasb-hunar kollejlari qanday sifatlarga ega bo’lgan o’qituvchilarni kutmoqda?",
+        "variantlar": {
+        "A": "Yangi pedagogik tafakkur egasi, munosib shaxs, o’z ishining ustasi bo’lgan o’qituvchini",
+        "B": "Pedagogik, psixologik nazariy va amaliy bilim, malakalarga ega bo’lgan o’qituvchini",
+        "C": "O’z fanini yaxshi biladigan, pedagogik ma’lumot egasi, psixologik bilim va malakalarni egallab olgan o’qituvchini",
+        "D": "Milliy tafakkurga ega, umummadaniy va kasbkor ma’lumotli o’qituvchini"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Mutaxassis sifatida o’qituvchidan nimalar talab etiladi?",
+        "variantlar": {
+        "A": "O’z fanini chuqur bilishi, pedagogik ta’sir ko’rsatishning maqbul usul va vositalarini tanlay olishi hamda qo’llay bilishi",
+        "B": "O’z vazifasini juda yaxshi bajarishi, bola shaxsini hurmat etishi",
+        "C": "Maktab, kollej litseyda o’quvchi, talabalarining o’quv-tarbiya jarayonini tashkil eta bilishi",
+        "D": "Izlanuvchan, ishchan, tadqiqotchilik ishi bilan ham shug’ullanadigan hamda maxsus milliy kasb xususiyatlariga ega bo’lishini"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Zamonaviy o’qituvchi maktabda ko’plagan vazifalarni bajaradi.",
+        "variantlar": {
+        "A": "O’qituvchi eng avvalo o’quv jarayonining tashkilotchisidir. Shuning uchun u darsda, darsdan tashqari paytlarda o’quv-tarbiya jarayonini tashkil eta bilishi kerak",
+        "B": "Bolalarga ta’lim-tarbiya berish",
+        "C": "Eng asosiysi- o’quvchilarga o’zligini tanitish, milliy g’urur xissini tarbiyalash",
+        "D": "O’quvchilarga mustaqil hayotda zarur bo’ladigan real bilimlarni berish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qanday o’qituvchi o’z o’quvchilaridan orqada qoladi, o’quvchilar vaqtini behuda ketkizadi, obro’sidan tushadi?",
+        "variantlar": {
+        "A": "Darslikdan nariga o’tmaydigan, uzatilayotgan axborotlardan bexabar, ijodiy izlanmaydigan",
+        "B": "Nutqiy qobiliyatga ega bo’lmagan, o’z fanini yaxshi bilmaydigan",
+        "C": "Liberal uslubdagi muloqot egasi",
+        "D": "Avtoritar uslubdagi muloqot egasi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining milliy tarbiyachi sifatidagi faoliyatining modeli, ko’rsatkich-larining mezonlari necha darajadan qilib belgilangan?",
+        "variantlar": {
+        "A": "To’rt darajadan",
+        "B": "Olti darajadan",
+        "C": "Besh darajadan",
+        "D": "Uch darajadan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Sharqda qadimda ham, hozirda ham ustozlarning o’ziga yarasha fazilatlari va usha fazilatlarning o’z mezonlari bo’lgan. Ularga qarab ustozlarga ijobiy yoki salbiy baho berishgan. Bular qanday fazilatlar?",
+        "variantlar": {
+        "A": "Shaxsiy va kasbiy fazilatlar",
+        "B": "Shirin muomila va sabr-toqatlilik fazilatlari",
+        "C": "Mehr-shafqatlilik va sahiylik fazilatlari",
+        "D": "Talabchanlik va marhamatlilik fazilatlari"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Sinf rahbarlari milliy tarbiyaviy faoliyatining samaradorlik darajalari qanday baholanadigan bo’ldi?",
+        "variantlar": {
+        "A": "Yaxshi, qoniqarli, past va yuqori darajada",
+        "B": "A’lo, yaxshi va yomon darajada",
+        "C": "Besh, to’rt, uch va yomon darajada",
+        "D": "A’lo, yaxshi, qoniqarli va qoniqarsiz darajada"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining milliy tarbiyachi sifatidagi shaxsiy va kasbiy sifatlarining namunaviy majmuasida 1-chi o’rinda qanday sifatlar turadi?",
+        "variantlar": {
+        "A": "Shaxsiy sifatlari",
+        "B": "Tashkilotchilik sifatlari",
+        "C": "Kommunikativlik sifatlari",
+        "D": "Pedagogik mahorati"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Milliy mafkuraviy onglilik, odoblilik, nozik didlik, tadbirkorlik, bolajonlik, kuzatuvchanlik sifatlari",
+        "variantlar": {
+        "A": "Shaxsiy",
+        "B": "Kommunikativlik",
+        "C": "Gnostik",
+        "D": "Amaliy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Sinf jamoasini milliy tarbiyaviy maqsadlarda jipslashtira bilish, boshqara bilish, o’quvchilarning ijtimoiy-milliy faolligini rivojlantirish, milliy tarbiyaviy hamkorlikni tashkil qilish deganda qanday sifatlar nazarda tutiladi?",
+        "variantlar": {
+        "A": "Tashkilotchilik",
+        "B": "Amaliy",
+        "C": "Gnostik",
+        "D": "Konstruktiv"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kishilar orasida aloqa o’rnata olish, o’quvchilar, guruhlararo, millatlararo munosabatlarni boshqara olish, o’quvchi qalbiga yo’l topa olish sifatlari",
+        "variantlar": {
+        "A": "Kommunikativ",
+        "B": "Shaxsiy",
+        "C": "Gnostik",
+        "D": "Tashkilotchilik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quvchini milliy tarbiya ob’ekti sifatida pedagogik o’rganish, milliy-tarbiyaviy vosita, tashkiliy shakl, uslublarni muqobil tanlash, o’z shaxsiy sifatlarini takomillashtirish sifatlari",
+        "variantlar": {
+        "A": "Gnostik",
+        "B": "Shaxsiy",
+        "C": "Tashkilotchilik",
+        "D": "Amaliy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Yaxshi rasm solish, raqsga tushish, buyumlarni yasay olish, birorta tarbiyaviy tadbir, bayramlarni rejalashtirish, tashkil qilish, o’tkazish, texnika vositalarini qo’llay olish deganda qanday sifatlari",
+        "variantlar": {
+        "A": "Amaliy",
+        "B": "Shaxsiy",
+        "C": "Tashkilotchilik",
+        "D": "Gnostik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quvchilarni o’ziga jalb qila olish, ona tilida sof, ifodali, ta’sirli so’zlash, aktorlik qobiliyati, mimika va pantomimika orqali o’z nutqining ta’sirchanligini oshira olish, emotsional barqarorlik sifatlari",
+        "variantlar": {
+        "A": "Amaliy",
+        "B": "Konstruktiv",
+        "C": "Pedagogik mahoratga egalik",
+        "D": "Kommunikativ"
+        },
+        "javob": "C"
+    },
+    {
+        "savol": "O’ziga xos pedagogik mafkurani, pedagogikaga oid fikrlarni, ustoz-shogird munosabatlari haqidagi eng qadimgi qarashlarni biz qaysi dinning muqaddas kitobida uchratamiz?",
+        "variantlar": {
+        "A": "Zardushtiylik dinining «Avesto» kitobida",
+        "B": "Xristian dinining «Injil» kitobida",
+        "C": "Islom dinining «Qur’on» kitobida",
+        "D": "Yaxudiy dinining «Ivrit» kitobida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "”…Afsuski, islomgacha bo’lgan davr tarbiyashunosligi tarixini yoritish imkoniyati bizda anchagina chegaralangan…",
+        "variantlar": {
+        "A": "Chunki arab istilochilari o’sha davrga tegishli barcha kitoblarni, shuningdek, Xorazm yozuvini ham yo’q qilishgan",
+        "B": "Chunki A.Makedonskiy «Avesto» kitobini va boshqa kitoblarni, yozuvni ham yo’q qildirib yuborgan",
+        "C": "Chunki forslar Xorazmni bosib olgach barcha kitoblarni yondirib yuborishgan",
+        "D": "Chunki Hindlar Turkistonga bostirib kirib barcha kitob va yozuvlarni yo’q qilib yuborishgan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Islomgacha bo’lgan davr tarbiyashunosligi haqidagi ma’lumotlarni biz qaysi manbalar orqali bilib olamiz?",
+        "variantlar": {
+        "A": "Al Beruniy hamda G’arb va Xitoy tarixchilari asarlaridan",
+        "B": "Al-Xorazmiy hamda G’arb va rus tarixchilari asarlaridan",
+        "C": "Strabonning «Geografiya» asari hamda ingliz tarixchilari asarlaridan",
+        "D": "M.Koshg’ariyning «Devonu lug’atit turk» hamda Eron tarixchilari asarlaridan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Xitoy tarixchisi Syuan Tszin Samarqand aholisining ahloqi va xulq-odobi haqida nimalarni yozib qoldirgan?",
+        "variantlar": {
+        "A": "Samarqandda bolalar o’qitiladigan savod maktablari borligini, murabbiy-o’qituvchilar bolalarga harbiy-jismoniy mashqlar va hunarga o’rgatishlarini",
+        "B": "Samarqandda maktab va madrasalar borligini, bolalar 7 yoshidan maktabga qatnashlarini yozadi",
+        "C": "Samarqandda rasadxona borligini va bu yerda olimlar osmon jismlarini muntazam kuzatib borganliklarini yozadi",
+        "D": "Samarqandda yangi, turkiy tilda «Alifbo» yaratilganini va bolalarning tezlikda xat-savodlari chiqayotganini yozadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Notiqni tarbiyalash» nomli asarni qaysi mashhur pedagog yozgan?",
+        "variantlar": {
+        "A": "Mark Fabiy Kvintilian",
+        "B": "Aristotel",
+        "C": "Gazzoliy",
+        "D": "Yan Amos Komenskiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi mashhur pedagog va amaliyotchi – o’qituvchining o’qituvchi, ota-onalarga bergan qimmatli maslahatlari qachon qaytadan kashf etildi hamda pedagoglar tomonidan zo’r diqqat bilan o’rganildi?",
+        "variantlar": {
+        "A": "M.F.Kvintilianning asarlari, «Uyg’onish» davrida",
+        "B": "O’rta asrlarda Jan Jak Russoning asarlari",
+        "C": "Yan Amom Komenskiyning asarlari, o’rta asr oxirida",
+        "D": "Aristotelning asari, ilk o’rta asrda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bolalar tarbiyasida qimmatli fikrlarni aytgan, sinf-dars tizimini yaratgan, «Yaxshi tashkil etilgan maktab qonunlari» asarini yozib qoldirgan «Uyg’onish» davrining buyuk pedagogining nomi qaysi qatorda to’g’ri yozilgan?",
+        "variantlar": {
+        "A": "YA.A.Komenskiy",
+        "B": "M.F.Kvintilian",
+        "C": "J.J.Russo",
+        "D": "I.G.Pestalotstsi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«O’qituvchi aql-farosatga, chiroyli nutqqa ega bo’lishi va o’quvchilarga aytmoqchi bo’lgan fikrlarini to’la va aniq ifodalay olishni bilmog’i zarur»…",
+        "variantlar": {
+        "A": "Ibn Sino",
+        "B": "A.Xorazmiy",
+        "C": "Al Beruniy",
+        "D": "Forobiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«O’qituvchi matonatli, sof vijdonli, rostgo’y va bolani tarbiyalash usullarini, axloq qoidalarini yaxshi biladigan odam bo’lmog’i lozim»…",
+        "variantlar": {
+        "A": "Ibn Sinoga",
+        "B": "N.Tusiyga",
+        "C": "Al Xorazmiyga",
+        "D": "Al Beruniyga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«O’qituvchilarni tarbiyalash to’g’risida» nomli asarning muallifi kim bo’ladi?",
+        "variantlar": {
+        "A": "Nasriddin Tusiy",
+        "B": "M.F.Kvintilian",
+        "C": "M.Kashg’ariy",
+        "D": "A.Disterveg"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Men a’zolar kasalligini davolashdan oldin odamlarning ruhiyatini davolashni zarur deb topdim. Chunki, a’zolar kasalligi bilan yuzlarcha, minglarcha odamlar xalok bo’lsalar, nodonlik, bilimsizlik tufayli o’n ming va yuz minglarcha odamlar xalok bo’ladilar…», deb qaysi olim aytgan?",
+        "variantlar": {
+        "A": "Abu Ali ibn Sino",
+        "B": "M.Kashg’ariy",
+        "C": "Nasriddin Tusiy",
+        "D": "A.Navoiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "A.Navoiy o’zining qaysi asarida o’qish va o’qitish masalalariga katta e’tibor beradi, o’qituvchilik kasbini sharaflaydi va ularning mehnatiga yuksak baho beradi?",
+        "variantlar": {
+        "A": "«Munshoot»",
+        "B": "«Nizmul – javohir»",
+        "C": "«Mahbub ul-qulub»",
+        "D": "«Hayrat ul-abror»"
+        },
+        "javob": "C"
+    },
+    {
+        "savol": "O’qituvchilikni … YEr yuzidagi har qanday kasbdan ko’ra yuqoriroq turadigan juda faxrli kasb...-deb hisoblagan buyuk pedagog kim?",
+        "variantlar": {
+        "A": "YA.A.Komenskiy",
+        "B": "I.G.Pestalotstsi",
+        "C": "A.Avloniy",
+        "D": "M.F.Kvintilian"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "«Rus o’qituvchilarinig o’qituvchisidir…»,- degan sharafli unvonga sazovor bo’lgan buyuk rus pedagogi kim bo’ladi?",
+        "variantlar": {
+        "A": "K.D.Ushinskiy",
+        "B": "V.P.Vaxterov",
+        "C": "N.F.Bunakov",
+        "D": "N.A.Korf"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik mahorat tushunchasi to’g’risida bugungi kunda ko’pdan ko’p ta’riflar mavjud. Shulardan eng maqbuli qaysi manbada bayon etilgan?",
+        "variantlar": {
+        "A": "Pedagogik entsiklopediyada",
+        "B": "«Pedagogik mahorat asoslari» o’quv qo’llanmasida",
+        "C": "N.I.Boldirevning «Sinf rahbari» kitobida",
+        "D": "I.N.Bajenovaning «Pedagogik izlanish» kitobida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Dono xalqimiz qanday kishilarni «Usta» deb ataydi?",
+        "variantlar": {
+        "A": "O’z kasbini maromiga yetkazib, uddaburronlik bilan bajaradigan kasb egalarini",
+        "B": "O’z ishini puxta, chiroyli, ixcham va ko’rkam bajaradigan kishini",
+        "C": "Bajargan ishi, mahsuloti boshqalarning e’tiborini qozonsa",
+        "D": "O’z kasbiga oid nazariy bilimlarni puxta egallab, ularni amalda tadbiq qila oladigan kishini"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kasb mahorati nimaning mahsuli",
+        "variantlar": {
+        "A": "Uzoq yillar davomida qilingan ijodiy mehnatning samarasi, orttirilgan shaxsiy tajribalarning mahsulidir",
+        "B": "Shaxsning olgan bilimlari, malaka va ko’nikmalarini amalda ijodiy qo’llashining mahsuli",
+        "C": "Shaxs tomonidan egallangan tajribalarni amaliyotda ijodiy qo’llanishning mahsuli",
+        "D": "Kasbiy faoliyat jarayonida o’z kasbiga oid bilimlarni tizimli rivojlantirishning mahsuli"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining mahorati qaerda shakllanadi?",
+        "variantlar": {
+        "A": "Kasbiy faoliyat jarayonida, maktabda shakllanadi",
+        "B": "Oliy o’quv yurtida ta’lim olish jarayonida shakllanadi",
+        "C": "«Pedagogik mahorat asoslari» qursini o’rganish natijasida shakllanadi",
+        "D": "Bolalarga ta’lim va tarbiya berish jarayonida shakllanadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik mahorat nima bilan o’lchanadi, o’qituvchi pedagogik mahoratini nima belgilaydi?",
+        "variantlar": {
+        "A": "Pedagogik faoliyatning qanday tashkil qilinganlik darajasi, ta’lim-tarbiya jarayoniga ajratilgan vaqtdan unumli foydalanib yuqori samaraga erishishi bilan belgilanadi",
+        "B": "O’quvchilar o’rtasida tarbiyaviy ishlarni qanday tashkil etgani, pedagogik texnikani qay darajada egallagani bilan o’lchanadi",
+        "C": "Kasbiy bilim, malakalarni qay darajada egallaganligi, darsni qanday tashkil eta olishi bilan",
+        "D": "Oliy o’quv yurtida olgan bilimlaridan foydalanib ta’lim-tarbiya jarayonini qanday uyushtirishi, nutqiy qobiliyatining yukorilik darajasi bilan o’lchanadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik mahorat o’qituvchining qanday sifatlari bilan uzviy aloqada?",
+        "variantlar": {
+        "A": "Pedagogik mahorat o’qituvchining maktabdagi faoliyati, shuningdek uning maxsus milliy kasb xususiyatlari, kommunikativlik qobiliyatlari bilan uzviy aloqada",
+        "B": "Pedagogik mahorat o’qituvchining shaxsiy faoliyati, shuningdek uning ijodkorligi, faolligi, kasbiy-ixtisosiy xislatlari bilan uzviy aloqada",
+        "C": "Pedagogik mahorat pedagogik faoliyat bilan, o’qituvchining nutqiy qobiliyati, insoniyligi va boshqa fazilatlari bilan uzviy aloqada",
+        "D": "Pedagogik mahorat o’qituvchining g’oyaviy-siyosiy e’tiqodi, siyosiy savodxonligi, tashkilotchiligi, xissiy va ahloqiy fazilatlari bilan uzviy aloqada"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining pedagogik mahorati nimalarda namayon bo’ladi?",
+        "variantlar": {
+        "A": "Ta’limiy, ma’naviy-ma’rifiy ishlarni, tarbiya jarayonini maqsadga muvofiq tashkil etishda, yuzaga kelgan ziddiyat va qarama-qarshiliklarni tezlikda yechishda, to’g’ri tahlil etishda va maqsadli harakatlar qilishida namayon bo’ladi",
+        "B": "Ta’lim-tarbiya jarayonini yuqori saviyada tashkil etishida, pedagogik masalalarni muvaffaqiyatli yechishida, o’quvchilarni milliy va umuminsoniy qadriyatlar asosida tarbiyalashida namayon buladi",
+        "C": "Kasbiy faoliyatini, ish rejalarini maqsadli amalga oshiruvida, o’z ishiga munosabatida, o’z oldiga buyuk maqsadlar qo’yishida namayon bo’ladi",
+        "D": "O’z kasbini mukammal bilishida, bolalarni sevishida, jamiyat tomonidan qo’yilgan aniq vazifani amalga oshirishida namayon bo’ladi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Faoliyatning to’rtta tarkibiy qismi bo’lib, bular…",
+        "variantlar": {
+        "A": "Maqsad, ob’ekt, sub’ekt, vosita",
+        "B": "Shaxs, maqsad, usul, vosita",
+        "C": "Ob’ekt, sub’ekt, uslub, maqsad",
+        "D": "Pedagog, maqsad, sub’ekt, vosita"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik maqsadni kim belgilaydi?",
+        "variantlar": {
+        "A": "Jamiyat",
+        "B": "Davlat",
+        "C": "Oliy va o’rta maxsus ta’lim vazirligi",
+        "D": "Prezident"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ta’lim-tarbiya jarayoniga o’qituvchi tomonidan qo’yilgan maqsad yana kimning ham maqsadiga aylanishi kerak?",
+        "variantlar": {
+        "A": "O’quvchining",
+        "B": "Barcha o’qituvchilarning",
+        "C": "Pedagogika jamoasining",
+        "D": "Ota-onalarning"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi bugungi faoliyatida kelajak uchun ishlaydi, o’quvchi esa …",
+        "variantlar": {
+        "A": "O’quvchi esa faqat bir kunning muammolari bilan yashaydi",
+        "B": "O’quvchi o’qituvchi bergan bilimlarni o’zlashtirish uchun yashaydi",
+        "C": "Berilgan uy vazifalarini bajarish, ta’lim-tarbiya tizimiga bo’ysunish uchun yashaydi",
+        "D": "O’qituvchi tomonidan qo’yilgan talablarni bajarish, bir kun davomida dars tinglash, ustozidan berilgan javoblariga baho olish uchun yashaydi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quvchi bilan o’qituvchi o’rtasidagi kelishmovchiliklarni novator o’qituvchi qanday atagan edi?",
+        "variantlar": {
+        "A": "«Tarbiya tragediyasining negizi»",
+        "B": "«Ta’lim – tarbiya tragediyasining asosi»",
+        "C": "«O’qituvchi va o’quvchi o’rtasidagi ziddiyat»",
+        "D": "«Tarbiya tragediyasining boshlanishi»"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi faoliyatining asosiy ob’ekti kim bo’ladi?",
+        "variantlar": {
+        "A": "O’quvchi",
+        "B": "Bola",
+        "C": "O’qituvchi",
+        "D": "Maktab o’quvchilari"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Zamonaviy pedagogik kontseptsiyaning mazmunini nima tashkil etadi?",
+        "variantlar": {
+        "A": "O’quvchi sub’ektini pedagogik jarayonning teng huquqli ishtirokchisiga aylantirish, ta’lim-tarbiyadan ko’zlangan maqsadning mohiyatini bolaga anglatish va bolani o’z hamkoriga aylantirish",
+        "B": "Bola shaxsini hurmat etish, uning faolligini oshirish, o’z-o’zini tarbiyalashga yo’naltirish",
+        "C": "Bolani o’zi bilan teng huquqli deb qarash, o’z fikrini erkin bayon qilishga o’rgatish, unga erkin tarbiya berish",
+        "D": "Bolaning ota-onasi bilan hamkorlikda ishlash, yangi pedagogik texnologiyalar asosida dars o’tish, o’quvchi shaxsiga hurmat bilan qarash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik mehnat ustalari qaerda vujudga keladi, qanday tarbiyalanadi?",
+        "variantlar": {
+        "A": "Pedagogik mehnat ustalari maktab, kollej va litseylarda vujudga keladi, bolalar, talabalar bilan muomilada tarbiyalanadi",
+        "B": "Pedagogik mehnat ustalarini oliy o’quv yurtida tarbiyalashadi, u o’zaro muomila, muloqot jarayonida tarbiyalanib boradi",
+        "C": "Pedagogik mehnat ustalari oliy o’quv yurtida faqat «Pedagogik mahorat asoslari» qursini o’qishlari natijasida vujudga keladi, har-xil treninglar o’tkazilib, ular tarbiyalanib boradi",
+        "D": "Pedagogik mexnat ustalari o’z ustida tizimli ishlashlari, bilimlarini tinmay oshirib borishlari, bola tarbiyasida pedagogik, psixologik bilimlarni ko’llay bilishlari natijasida vujudga keladi, tarbiyalanadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik mahorat nima va u nimalardan tashkil topadi?",
+        "variantlar": {
+        "A": "Bu – faxm va farosat, bilimlarning chinakkam ilmiyligi, bola tarbiyasidagi qiyinchiliklarni yenga olishga qodir bo’lgan nufuzli rahbarlik, bola qalbini xis qila bilish, unga avaylab yondashish, ijodiy dadillik, ilmiy tahlil, hayol va fantaziyaga bo’lgan qobiliyat mujassamidir",
+        "B": "Bu yangi texnologiyalar asosida dars berish, sinf jamoasini mohirona boshqara olish, empatiyaga hozirlik, pedagogik vaziyatlarni tezlikda tahlil etib, uni yecha olish qobiliyatidir",
+        "C": "Bu – ilmiy bilimlarga ega bo’lish, oliygohda olgan ilmiy bilimlarini maktab amaliyotida qo’llay bilish, bolaga ehtiyotkorlik bilan yondasha olish, ijodkorlik va faollikdir",
+        "D": "Bu – kuch va g’ayrat, qobiliyat, tirishqoqlik, ilmiy bilimlar, iroda, samiymiylik, dilkashlik, to’g’rilik va halollik kabi xislatlarning mujassamidir"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "« … Pedagogika eng dialektik, harakatchan, murakkab va xilma – xil fandir»",
+        "variantlar": {
+        "A": "A.S.Makarenko",
+        "B": "YA.A.Komenskiy",
+        "C": "A.Avloniy",
+        "D": "S.Aziziy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi pedagog olimlar, mutafakkir-faylasuflar o’qituvchilar diqqatini pedagogik mahoratni egallashga, ifodali gapira olishga, o’zini ishchan, oliy himmatlilik holatga keltira olishga kirishgan?",
+        "variantlar": {
+        "A": "Konfutsiy, A.Avloniy, N.Tusiy, K.D.Ushinskiy",
+        "B": "L.N.Tolstoy, A.Avloniy, A.Navoiy, Platon",
+        "C": "Sokrat, M.F.Kvintilian, A.Navoiy, Demosfen",
+        "D": "Aristotel, M.F.Kvintilian, A.Navoiy, A.Avloniy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining talablari bilan o’quvchining xohishlari o’rtasidagi tafovutlar kelib chiqishiga sabab nima?",
+        "variantlar": {
+        "A": "O’qituvchi ta’lim-tarbiya tizimida fan, texnika yutuqlarini, ilg’or ish tajribalarini, yangi o’qitish vositalarini, ilg’or pedagogik texnologiyalarni, interaktiv metodlarni qo’llashni xohlaydi, o’quvchi esa o’qitishning an’anaviy usullarda olib borilishini xohlaydi, yangiliklarni qiyinchilik bilan qabul qiladi",
+        "B": "O’qituvchi o’quvchidan Davlat ta’lim standartlari bo`yicha bilimlarni egallashga, maktab ichki qonun-qoidalariga so’zsiz bo’ysunishni talab qiladi, o’quvchi esa buni og’riqsiz qabul qila olmaydi, xohlamaydi",
+        "C": "O’qituvchi sinf o’quvchilari uni tinch tinglab o’tirishini, savollariga darxol javob berishlarini xohlaydi, o’quvchilar esa jim o’tira olmaydi, tartibni buzadi, natijada o’qituvchi va o’quvchilar o’rtasida qarama qarshilik, ziddiyatlar yuzaga keladi",
+        "D": "O’qituvchi o’zi bergan savollariga o’quvchi chuqur va atroflicha javob berishini istaydi, o’quvchi esa yuzaki, o’rtacha javob berib yuqori baho olishni xohlaydi. Natijada o’qituvchining talabi bilan o’quvchining xohishi o’rtasida ziddiyat kelib chiqadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi va o’quvchilar o’rtasidagi ziddiyatlarning ijobiy hal etilishida murabbiy-ustozdagi qanday fazilatlar alohida ahamiyat kasb etadi?",
+        "variantlar": {
+        "A": "O’qituvchining insoniyligi, shaxsining insoparvarlik yo’nalganligi",
+        "B": "O’qituvchining bolalar jamoasiga o’z munosabatini ijobiy tarzda o’zgartirishi, muruvvatli, samimiy munosabatda bo’lishi",
+        "C": "O’z fanini yanada mukammalrok bilishi, didaktik va tashkilotchilik qobiliyatlarini yanada rivojlantira borishi",
+        "D": "O’qituvchining insoniylik strategiyasi, tarbiya vositalarini yaxshilashi, sinf jamoasini shakllantirish metodikasini puxta egallab olishi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qanday o’qituvchini mukammal o’qituvchi deb hisoblasa bo’ladi?",
+        "variantlar": {
+        "A": "O’z fanini chuqur biladigan, pedagogik madaniyatga ega bo’lgan o’qituvchini",
+        "B": "Chinakkam ilmiy bilimlarga ega bo’lgan, madaniyatli, dunyoqarashi keng o’qituvchini",
+        "C": "Milliy an’ana va urf-odatlar, milliy qadriyatlarni yaxshi biladigan, ularga og’ishmay amal etadigan, pedagogika va psixologiya fanlarini yaxshi biladigan o’qituvchini",
+        "D": "Fan va texnika yangiliklaridan xabardor, barcha axborotlar oqimi o’zidan chiqishini xohlaydigan, mustahkam irodali, kattiqqul o’qituvchini"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bolaning fanga qiziqishida nima alohida o’rinda turadi?",
+        "variantlar": {
+        "A": "O’quvchining o’z o’qituvchisi shaxsiga bo’lgan hurmati, ustozining diqqatiga sazovor bo’lishi, do’stona va samimiy o’zaro munosabatlar",
+        "B": "Bolaning bevosita shu fanni sevishi",
+        "C": "Ota-onasining ham shu fan bilan qiziqishi, kelgusida shu fan sohasiga doir kasb tanlashni xohlagani",
+        "D": "O’qituvchining kasbiy mahorati, darsni qiziqarli o’tishi, o’z faniga oid yangiliklar bilan bolalarni doimo tanishtirib borishi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kasbiy mahoratning fundamental asosi nima?",
+        "variantlar": {
+        "A": "Bilimlar",
+        "B": "Pedagogik talab",
+        "C": "Tashkilotchilik qobiliyatlari",
+        "D": "Nutq madaniyati va o’qituvchining tashqi ko’rinishi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining «Kasbiy bilimi» tushunchasini keng ma’noda qanday izohlash mumkin?",
+        "variantlar": {
+        "A": "Mutaxassislik fani bilan bola tarbiyasiga oid bilimlar majmuasi ma’nosida",
+        "B": "Bola shaxsi tarbiyasiga oid bilimlarga ega bo’lishi deb",
+        "C": "O’z fanini o’quv fani doirasidagidan ham ko’proq bilishi ma’nosida",
+        "D": "O’qituvchining DTS talablari doirasida bilimlarga egaligi, akademik bilimlar sohibi ekanligi ma’nosida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining o’z xulqini tashkil qilishi usullari majmuasiga nima deyiladi?",
+        "variantlar": {
+        "A": "Pedagogik texnika",
+        "B": "O’z-o’zini boshqarish",
+        "C": "Mimika va pantomimika",
+        "D": "Nutqiy qobiliyatlar"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik texnikaga oid usullar necha guruhga ajratiladi?",
+        "variantlar": {
+        "A": "Ikki guruhga",
+        "B": "Uch guruhga",
+        "C": "To’rt guruhga",
+        "D": "Besh guruhga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’z-o’zini boshqarish bilan bog’liq bo’lgan usullar turkumiga qaysi qatordagilari to’g’ri keladi?",
+        "variantlar": {
+        "A": "O’qituvchining tana harakatlari, xissiy xolatlarini va nutqiy jarayonni boshqarish",
+        "B": "O’z-o’zini tarbiyalash, o’z-o’zini baholash, o’z-o’zini tahlil etish",
+        "C": "O’z xulqini tashkil etish, kayfiyatini boshqarish, o’quvchilarga ta’sir eta bilish",
+        "D": "O’z shaxsiy sifatlarini boshqarish, pantomimika, pedagogik nazokat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quvchilar bilan o’zaro munosabatlarni o’rnata olish usul va malakalariga nimalar kiradi?",
+        "variantlar": {
+        "A": "O’quvchilarga ta’sir o’tkazish, boshqarish, ishontirish",
+        "B": "O’z emotsional xolatini boshqarish, tartibga solish, autogen mashq",
+        "C": "Jismoniy mashq, nafas olish va artikulyatsion zaryadlar, xazil-mutoyibaga moyil bo’lish",
+        "D": "So’z vositasidan foydalanish, doska oldida turish malakasi, xotirjamlik, bosiqlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qanday individual ruhiy xususiyatlarga qobiliyat deyiladi, Eng to’g’ri javob qaysi qatorda berilgan?",
+        "variantlar": {
+        "A": "Shaxsning natijasida o’sha kasbni yuksak darajaga ko’tarishiga qobiliyat muayyan faoliyat yuzasidan layoqati va uning ishni muvaffaqiyatli bajarishidagi o’ziga xos imkoniyatlarini ifodalovchi individual xususiyatlariga qobiliyat deyiladi",
+        "B": "Qobiliyatlar tug’ma bo’lib unga bir ishni boshqalarga nisbatan juda yaxshi bajara olishi kiradi",
+        "C": "Istalgan bir kishida biror bir soha bo`yicha bironta fazilatning boshqalarga qaraganda kuchliroq rivojlanganligiga qobiliyat deyiladi",
+        "D": "Bironta kasb egasining o’z ustida ishlashi, bilim olishi, malakalar orttirishi deyiladi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Samarali pedagogik faoliyatni ta’minlovchi, o’qituvchi uchun zarur bo’lgan yetakchi pedagogik qobiliyatlardan qanchasini ajratib ko’rsatish mumkin?",
+        "variantlar": {
+        "A": "10 tasini",
+        "B": "6 tasini",
+        "C": "8 tasini",
+        "D": "5 tasini"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Pedagogik mahoratni egallab olish o’qituvchida qanday eng muhim xususiyatning bor yoki yo’qligiga bog’liq?",
+        "variantlar": {
+        "A": "Pedagogik qobiliyatning",
+        "B": "Uddaburonlikning",
+        "C": "Pedagogik layoqatning",
+        "D": "Pedagogik yo’nalganlikning"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Maxsus pedagogik qobiliyatlar va ularni turlarga ajratish ustida O’zbekistonlik psixolog va pedagoglardan ilmiy izlanishlar olib borayotgan olimlar",
+        "variantlar": {
+        "A": "E.Goziev, M.G.Davletshin, R.Z. Gaynetdinov, A.Jabborov",
+        "B": "N.D.Levitov, F.N.Gnobolin, N.V.Kuzmina, I.S.Marыnko",
+        "C": "N.I.Boldirev, N.D.Levitov, I.N.Bajenov, I.Nishonaliyev",
+        "D": "X.Hamidov, A.Hasanbaeva, YU.K.Babanskiy, L.I.Ruvinskiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi o’quvchilar bilan o’zaro to’g’ri muloqot o’rnatishi natijasida o’quvchilarda o’ziga nisbatan ishonch va xayrihohlikni uyg’ota olish qobiliyati",
+        "variantlar": {
+        "A": "Kommunikativ",
+        "B": "Didaktik",
+        "C": "Pertseptiv",
+        "D": "Suggestiv"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kommunikativ qobiliyatlar yana qanday qobiliyatlar bilan birga uyg’unlashib ketsa o’quvchilarga yanada samaraliroq ta’sir etadi",
+        "variantlar": {
+        "A": "Tashkilotchilik qobiliyatlari bilan",
+        "B": "Didaktik qobiliyatlar bilan",
+        "C": "Kelajakni ko’ra bilish qobiliyatlari bilan",
+        "D": "Nutqiy qobiliyat bilan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quvchilarga to’g’ri muomila qila olish, bolaga yaqinlasha olish, ular bilan pedagogik nuqtai nazardan samarali o’zaro munosabatlarni o’rnata bilishdagi o’qituvchining fazilati",
+        "variantlar": {
+        "A": "Pedagogik nazokatning",
+        "B": "Emotsional barqarorlikning",
+        "C": "Pedagogik taktning",
+        "D": "Boshqalarga ta’sir etish, uqtirish layoqatining"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi o’zidagi kommunikativ qobiliyatni pedagogik faoliyati jarayonida shakllantirishi uchun bir nechta asosiy shartlar",
+        "variantlar": {
+        "A": "O’quvchining yuz ifodasini «o’qish»ga o’rganishi, bolaning tashqi ko’rinishidan uning psixik xolatini aniqlash, o’quvchiga o’z o’qituvchisi bilan muloqot va muomila qilishga imkoniyat yaratib berish",
+        "B": "O’qituvchi kuzatuvchan bo’lishi, har bir bolani besh barmog’iday bilishi, u o’zini o’quvchi o’rniga qo’ya bilishi",
+        "C": "Diqqatni taqsimlay olishi, bolaning ruhiy xolatlarini o’rganib borishi va har bir o’quvchi haqida o’z fikri, nuqtai-nazariga ega bo’lishi",
+        "D": "Bolaga ta’sir etishning eng qulay usullarini izlab topishi, aniq pedagogik vaziyatlar hosil qila bilishi, o’quvchi shaxsining psixologik xususiyatlarini doimo o’rganishi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchida pedagogik nazokatning yo’qligi og’ir oqibatlarga olib keladi masalan",
+        "variantlar": {
+        "A": "O’quvchilarning o’qituvchidan ko’ngillari soviydi, obro’siga putur yetadi, o’quvchilar namoyishkorona o’z noroziliklarini bildira boshlaydilar",
+        "B": "O’quvchi o’qituvchiga gap qaytaradi, darsiga kirmaydi, fanini yomon ko’radi",
+        "C": "O’quvchilar o’qituvchining gapiga, pand-nasihatlariga quloq solmaydilar, davomat va o’zlashtirish keskin pasayib ketadi",
+        "D": "Arzimas xato uchun o’quvchiga qo’pol va ko’ngilga og’ir botadigan gaplar aytib, jerkib berilsa o’quvchi bunday o’qituvchining darsiga kirmay qo’yadi, maktabdan bezadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining insoniy fazilatlari, ijobiy xislatlari to’g’risida gapira turib, o’quvchilar uning qaysi xislatlarini birinchi o’ringa qo’yadilar?",
+        "variantlar": {
+        "A": "Adolatliligini",
+        "B": "Dilkashligini",
+        "C": "Samimiyligini",
+        "D": "Hushmuomilaligini"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quvchilarga o’quv materialini tushunarli, qiziqarli, aniq-ravshan va lo’nda qilib bayon etilishining asosini tashkil etuvchi qobiliyat qanday qobiliyatlar turiga kiradi?",
+        "variantlar": {
+        "A": "Didaktik qobiliyatlar turiga",
+        "B": "Akademik bilimlarni egallash qobiliyatiga",
+        "C": "Tashkilotchilik qobiliyatlariga",
+        "D": "Nutqiy qobiliyat turiga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchida axborotlar, bilimlar, yangiliklarni egallashga moyillik, o’z fani, kasbi sohasidagi barcha yangi materiallar bilan tanishib, yig’ib borish, oddiy ilmiy pedagogik tadqiqot olib borish va natijada o’z fanini juda chuqur bilish qaysi qobiliyat turiga kiradi?",
+        "variantlar": {
+        "A": "Akademik bilimlarni egallash qobiliyat turiga",
+        "B": "Didaktik qobiliyatlar turiga",
+        "C": "Kommunikativ qobiliyatlar turiga",
+        "D": "Pertseptiv qobiliyatlar turiga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Sinf jamoasini uyushtirish, jipslashtirish, o’quvchilar o’rtasida tashkilotchilik ishlarini olib bora olish, ularni har turli ijtimoiy-foydali ishlarga faol jalb eta olish qaysi qobiliyat turiga kiradi?",
+        "variantlar": {
+        "A": "Tashkilotchilik",
+        "B": "Kommunikativlik",
+        "C": "Didaktik",
+        "D": "Nutqiy qobiliyat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi o’z nutqida qanday nuqsonlarga yo’l qo’ymasligi kerak?",
+        "variantlar": {
+        "A": "Stilistik, grammatik va fonetik nuxsonlarga yo’l qo’yib gapirmasligi",
+        "B": "Tez-tez hamda bidirlab gapirmasligi, juda past ovozda so’zlamasligi",
+        "C": "Baqirib, chinqirib, juda baland ovozda gapirmasligi",
+        "D": "Ifodasiz, bir xil tovushda (monoton nutq) gapirmasligi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qobiliyatli o’qituvchi o’z darsini nimalarni xisobga olgan holda tashkil etadi?",
+        "variantlar": {
+        "A": "Sinf o’quvchilari ruhiyatini, tarbiyalanganlik darajasini, bilim va kamolotini hisobga olgan holda",
+        "B": "Sinf o’quvchilarining bilimlarni o’zlashtirish darajasini hisobga olgan holda",
+        "C": "Mavzuning o’quvchilar uchun oson va yengilligini hisobga olgan holda",
+        "D": "Mavzuni bayon etishning harakter va shaklini alohida hisobga oladi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Akademik bilimlar! Shuningdek, bular yana qaysi fanlar sohasiga oid qobiliyatlar ham hisoblanadi?",
+        "variantlar": {
+        "A": "Matematika, fizika, biologiya, ona tili, adabiyot, tarix va boshqa shu kabi fanlar sohasiga oid",
+        "B": "Falsafa, chet tillari, matematika, iqtisod, pedagogika va psixologiya",
+        "C": "Tarix, chizmachilik, falsafa, tabiatshunoslik, sotsiologiya, ximiya kabi",
+        "D": "Falsafa, geografiya, tabiatshunoslik, biologiya, ekologiya, iqtisod kabi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchining tashkilotchilik qobiliyati 1-chidan: o’quvchilar o’rtasida tashkilotchilik ishlarini olib bora olishida, sinf jamoasini uyushtirish va jipslashtirishda namayon bo’lsa, 2-chidan – u nimalarda namayon bo’ladi?",
+        "variantlar": {
+        "A": "O’qituvchi o’zining shaxsiy faoliyatini tashkil eta bilishida, unda aniqlik va tartib-intizom, mas’uliyat, batartiblikning bo’lishida, vaktni xis etishida",
+        "B": "Turli xil tarbiyaviy tadbirlarni rejalashtirish, tayyorlash va o’tkazishda, bolalarni ijtimoiy-foydali mexnatga jalb eta olishda",
+        "C": "Dars jarayonini tashkil etishida, sinfda ishchanlik kayfiyatini yarata olishida",
+        "D": "O’quvchilarni muhim vazifalarni xal etishga ruxlantirishida, sinf o’quvchilari jamoasini jipslashtirishida"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi o’z fani bo`yicha yuksak bilim saviyasiga erishishi, boshqalarni oyil qoldirishi, o’quvchilarda o’z faniga qiziqish uyg’ota olishi uchun qanday odam bo’lmog’i kerak?",
+        "variantlar": {
+        "A": "U yuksak pedagogik madaniyatli, har tomonlama bilimli, keng eruditsiyaga ega bo’lgan inson bo’lmog’i kerak",
+        "B": "O’z fanini chuqur biluvchi, dunyoqarashi keng, tarbiya ko’rgan kishi bo’lmog’i lozim",
+        "C": "U pedagogika va psixologiya fanlarini yaxshi biladigan, nazariy bilimlarni amaliyotda qo’llay oladigan, yumorni tushunadigan, nazokatli odam bo’lmog’i kerak",
+        "D": "O’quvchilarning ichki dunyosiga kira oladigan, boshqalarga o’qtirish, ta’sir etishni yaxshi biladigan, xushchakchak va dilkash odam bo’lmog’i kerak"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Mohir o’qituvchilarning nutqi doimo qaysi jihatlari bilan boshqalarnikidan ajralib turadi?",
+        "variantlar": {
+        "A": "Mohir o’qituvchining nutqi o’zining ichki kuchi, ishonchi, kundaligi, o’zi gapirayotgan mavzuga qiziqqanligi bilan ajralib turadi",
+        "B": "Mohir o’qituvchining nutqi doimo o’zining xis-xayajonga to’laligi, mazmunliligi bilan boshqalardan ajralib turadi",
+        "C": "Mohir o’qituvchining nutqida parazit so’zlar ishlatilmaydi, aksincha, u xazil, xalq maqollariga boyligi bilan ajralib turadi",
+        "D": "Mohir o’qituvchining nutqi o’zining jozibadorligi, emotsionalligi, ifodaliligi bilan boshqalarnikidan ajralib turadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’quvchilarga beriladigan axborotlar shunday tuzilishi kerakki, bunda o’quvchilarning fikru-zikri va diqqat-e’tibori yuqori darajada faollashsin. Buning uchun o’qituvchi sinf o’quvchilariga savollar berib yo’naltiradi",
+        "variantlar": {
+        "A": "«…Bunda yanada diqqatliroq bo’ling, miyangizni ishlating! O’ylang, yana bir marta o’ylab ko’ring!»…",
+        "B": "«Ma’ruzaning mana shu joyini yana bir marta o’king, fikrlang! Har tomonlama o’ylang, yanglishmang!»",
+        "C": "«Tag’in bir marta miyangizni ishlatib ko’ring-chi… Meni savolimni oldin muloxaza qilib ko’ring!»",
+        "D": "«Muammoli savolni oldin har tomonlama o’ylab ko’rish kerak»… Savolga javob berishda analiz va sintez metodlaridan foydalaning!"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Boshqalarga ta’sir etish, uqtirish layoqati o’qituvchining obro’si, irodaviy xislatlari, uning o’ziga bo’lgan ishonchi, xaqligi bilan bog’liqdir",
+        "variantlar": {
+        "A": "Suggestiv qobiliyatlar",
+        "B": "Pertseptiv qobiliyatlar",
+        "C": "Obro’ orttira olish qobiliyati",
+        "D": "Kommunikativlik qobiliyati"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O’qituvchi o’z obro’sini orttirishi uchun nima qilishi kerak?",
+        "variantlar": {
+        "A": "O’qituvchi o’zi o’qitayotgan fanini juda yaxshi bilishi, mexr-oqibatli bo’lishi, pedagogik nazokatga og’ishmay amal qilishi, shuningdek, talabchan, adolatli, printsipial bo’lmog’i lozim",
+        "B": "O’quvchilarga ko’proq talablar qo’yishi, doimo nazorat qilib turishi, adolatli baho qo’yishi kerak",
+        "C": "Chiroyli, bejirim kiyinishi, ozoda yurishi, ma’noli nutq so’zlashi kerak",
+        "D": "Bolalar bilan muloyim gapirishi, baqirmasligi, jerkimasligi kerak"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Beruniy o`zining qaysi asarlarida pedagogika va psixologiyaga oid noyob fikr-mulohazalarini bayon etadi?",
+        "variantlar": {
+        "A": "Mineralogiya, Hindiston",
+        "B": "Mineralogiya, Avesto",
+        "C": "Mahbub ul-qulub",
+        "D": "Tabobat, Hindiston"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Voizlik san’ati namoyondalari tinglovchilarning ijtimoiy-siyosiy mavqeyi hamda lavozimlarini hisobga olgan holda nechta yo’nalish bo’yicha faoliyat ko’rsatishgan?",
+        "variantlar": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ixtiyoriydan keyingi diqqat boshqacha qanday ataladi?",
+        "variantlar": {
+        "A": "muvofiqlashgan",
+        "B": "majburiy",
+        "C": "ixtiyoriy",
+        "D": "ixtiyorsiz"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Diqqatning bir faoliyat turidan boshqa faoliyatga tez o`tish xususiyati nima?",
+        "variantlar": {
+        "A": "ko`chish",
+        "B": "taqsimlanish",
+        "C": "bo`linishi",
+        "D": "hajmi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ishga nihoyat darajada berilib ketish natijasidagi diqqatning salbiy tomoni?",
+        "variantlar": {
+        "A": "parishonxotirlik",
+        "B": "pastligi",
+        "C": "sustligi",
+        "D": "aktivligi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "So`z belgilari sistemasi nima?",
+        "variantlar": {
+        "A": "til",
+        "B": "tafakkur",
+        "C": "diqqat",
+        "D": "nutq"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "So`z belgilari sistemasi sifatida tildan nimada foydalaniladi?",
+        "variantlar": {
+        "A": "nutq faoliyatida",
+        "B": "faoliyatda",
+        "C": "sezgida",
+        "D": "idrokda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Nutq bilan bog`liq psixik kasallik?",
+        "variantlar": {
+        "A": "afaziya",
+        "B": "skleroz",
+        "C": "gripp",
+        "D": "ongsizlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Nutqni o`zlashtirishgacha bo`lgan davrni qaysi davrlarga bo`lish mumkin?",
+        "variantlar": {
+        "A": "gu-gulash, gudurlash",
+        "B": "gapirish",
+        "C": "so`zlash",
+        "D": "onglilik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bola nutqi semantikasi taraqqiyoti kim tomonidan o`rganilgan?",
+        "variantlar": {
+        "A": "L.S.Vigotskiy",
+        "B": "Petrovskiy",
+        "C": "Slavina",
+        "D": "Leontev"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Til qaysi psixik jarayon bilan mahkam bog`langan?",
+        "variantlar": {
+        "A": "tafakkur",
+        "B": "diqqat",
+        "C": "idrok",
+        "D": "sezgi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Materiyaning sezgi organlarimizga ta`sir qilish natijasi nima?",
+        "variantlar": {
+        "A": "sezgi",
+        "B": "idrok",
+        "C": "ong",
+        "D": "xayol"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Analizator nechta qismdan iborat?",
+        "variantlar": {
+        "A": "3ta",
+        "B": "1 ta",
+        "C": "2 ta",
+        "D": "6ta"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Analizatorlar qanday vazifani bajaradi?",
+        "variantlar": {
+        "A": "analiz va sintez",
+        "B": "qabul qilish",
+        "C": "uzatish",
+        "D": "sezish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Analizatorlarning o`zaro munosabatida va mashq qilish natijasida sezgirlikning ko`payishi nima deb ataladi?",
+        "variantlar": {
+        "A": "sensibilizatsiya",
+        "B": "sinesteziya",
+        "C": "moslashuv",
+        "D": "ko`chish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qo`zg`atuvchining biror analizatorga ta`siri bilan boshqa analizatorga xos sezgining paydo bo`lishi nima deb ataladi?",
+        "variantlar": {
+        "A": "sinesteziya",
+        "B": "ko`chishi",
+        "C": "moslashuv",
+        "D": "aks ettirish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Narsa va hodisalarning yaxlit bir obraz sifatida aks etishi nima?",
+        "variantlar": {
+        "A": "idrok",
+        "B": "sezgi",
+        "C": "diqqat",
+        "D": "xotira"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Idrokning asosiy xususiyati?",
+        "variantlar": {
+        "A": "yaxlitlik",
+        "B": "aktivlik",
+        "C": "tezligi",
+        "D": "tezlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Idrokning odam psixik hayoti mazmuniga va odam shaxsining xususiyatlariga bog`liqligi nima deyiladi?",
+        "variantlar": {
+        "A": "appersepsiya",
+        "B": "xarakter",
+        "C": "akkomadasiya",
+        "D": "muhit"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Biror murakkab faoliyatni muvaffaqiyatli, mustaqil va original bajarishga imkon beradigan qobiliyat sistemasi nima?",
+        "variantlar": {
+        "A": "talant",
+        "B": "iqtidor",
+        "C": "qiziqish",
+        "D": "qobiliyat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Talantlarning uyg`onishi nimaga bog`liq?",
+        "variantlar": {
+        "A": "ijtimoiy sharoit",
+        "B": "qobiliyat",
+        "C": "irsiyatga",
+        "D": "genga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qobiliyat kurtaklari rivojlanayotgan bolalar maktabda qanday sinflarda o`qiydilar?",
+        "variantlar": {
+        "A": "iqtidorli",
+        "B": "oddiy",
+        "C": "maxsus",
+        "D": "yordamchi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Talant rivojlanishi asosida nima yotadi?",
+        "variantlar": {
+        "A": "iqtidor",
+        "B": "sharoit",
+        "C": "muhit",
+        "D": "qobiliyat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Kuzatish va eksperiment metodi qaysi metodlar turkumiga kiradi?",
+        "variantlar": {
+        "A": "asosiy",
+        "B": "umumiy",
+        "C": "yordamchi",
+        "D": "xususiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Suhbat, anketa, hujjatlarni o`rganish metodlari qaysi metodlar turkumiga kiradi?",
+        "variantlar": {
+        "A": "yordamchi metodlar",
+        "B": "asosiy",
+        "C": "xususiy",
+        "D": "umumiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Temperament, xarakter, qobiliyat qaysi tipologik xususiyatlarga kiradi?",
+        "variantlar": {
+        "A": "individual",
+        "B": "tipologik",
+        "C": "shaxsiy",
+        "D": "fiziologik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Hayotda gavdalanmaydigan obrazlarni xayolning qaysi turi yaratadi?",
+        "variantlar": {
+        "A": "fantaziya",
+        "B": "ijodiy",
+        "C": "tiklovchi",
+        "D": "passiv"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tasavvur, fantaziya, orzu, istak xayolning qaysi turiga kiradi?",
+        "variantlar": {
+        "A": "passiv",
+        "B": "ijodiy",
+        "C": "aktiv",
+        "D": "tiklovchi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ijodiy va tiklovchi xayol xarakteriga ko`ra qanday?",
+        "variantlar": {
+        "A": "aktiv",
+        "B": "passiv",
+        "C": "yashirin",
+        "D": "orzu xayol"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Yangi obrazlarni yaratuvchi xayol turi?",
+        "variantlar": {
+        "A": "ijodiy",
+        "B": "aktiv",
+        "C": "passiv",
+        "D": "orzu"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Muvaqqat nerv bog`lanishlarining tutashishi va ularning keyinchalik aktuallashishi?",
+        "variantlar": {
+        "A": "xotira fiziologik asosi",
+        "B": "tafakkur",
+        "C": "nutq",
+        "D": "miya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Birdan yonishga, portlashga o`xshagan psixologik holat?",
+        "variantlar": {
+        "A": "affekt",
+        "B": "hukm",
+        "C": "deffekt",
+        "D": "refleks"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Aqliy taraqqiyotning yaqin zonasi kim tomonidan kashf qilingan?",
+        "variantlar": {
+        "A": "L.S.Vigotskiy",
+        "B": "Petrovskiy",
+        "C": "Z.Freyd",
+        "D": "Elkonin"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Insonning yetakchi axloqiy hislaridan biri?",
+        "variantlar": {
+        "A": "burch hissi",
+        "B": "o`rtoqlik",
+        "C": "do`stlik",
+        "D": "sevgi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`rtoqlik munosabatlarining eng yuqori cho`qqisi?",
+        "variantlar": {
+        "A": "muhabbat hissi",
+        "B": "do`stlik hissi",
+        "C": "o`rtoqlik hissi",
+        "D": "vijdon hissi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qarorga kelishda nimalar paydo bo`ladi?",
+        "variantlar": {
+        "A": "motivlar kurashi",
+        "B": "vazifalar",
+        "C": "maqsadlar",
+        "D": "ehtiyoj"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Mustaqillikning qarama-qarshi tomoni?",
+        "variantlar": {
+        "A": "tobelik",
+        "B": "moyillik",
+        "C": "botirlik",
+        "D": "jasurlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Dadillikning qarama-qarshi tomoni?",
+        "variantlar": {
+        "A": "jur`atsizlik",
+        "B": "sabrsizlik",
+        "C": "chidamsizlik",
+        "D": "botirlik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Xarakterning ma`lum davrdagi ko`rinadigan xususiyati?",
+        "variantlar": {
+        "A": "dinamikligi",
+        "B": "tipik",
+        "C": "fiziologik",
+        "D": "shaxsiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bir xildagi harakatlarning ko`p martalab takrorlash asosida nimalar hosil bo`ladi?",
+        "variantlar": {
+        "A": "odatlar",
+        "B": "xarakter",
+        "C": "ko`nikma",
+        "D": "malaka"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qobiliyat asosan qaysi metod yordamida o`rganiladi?",
+        "variantlar": {
+        "A": "test",
+        "B": "suhbat",
+        "C": "so`rov",
+        "D": "anketa"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Nima sababdan o`smir yosh davrida diqqat susayadi?",
+        "variantlar": {
+        "A": "ehtiyojlar kengayadi",
+        "B": "qiziqish yo`qoladi",
+        "C": "intilish pasayadi",
+        "D": "fikrlaydi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Borliqning umumlashtirilib aks ettirilishi nima?",
+        "variantlar": {
+        "A": "bilim",
+        "B": "malaka",
+        "C": "ko`nikma",
+        "D": "xayol"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Malakalarning avtomatlashishi nima?",
+        "variantlar": {
+        "A": "ko`nikma",
+        "B": "odatlar",
+        "C": "malaka",
+        "D": "xarakter"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Obektiv olamning subektiv aks ettirilishi nima?",
+        "variantlar": {
+        "A": "psixika",
+        "B": "diqqat",
+        "C": "sezgi",
+        "D": "idrok"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Laboratoriya eksperimenti qayerda o`tkaziladi?",
+        "variantlar": {
+        "A": "laboratoriyada",
+        "B": "tabiatda",
+        "C": "dalada",
+        "D": "ko`chada"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tabiiy eksperiment qanday sharoitda o`tkaziladi?",
+        "variantlar": {
+        "A": "tabiiy sharoitda",
+        "B": "laboratoriyada",
+        "C": "dalada",
+        "D": "auditoriyada"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Maxsus metodikalar yordamida maxsus sharoitlarda o`tkaziladigan metod turi?",
+        "variantlar": {
+        "A": "eksperiment",
+        "B": "kuzatish",
+        "C": "anketa",
+        "D": "test"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Eng oddiy psixik vosita nima?",
+        "variantlar": {
+        "A": "yozma nutq",
+        "B": "til",
+        "C": "og`zaki nutq",
+        "D": "kino"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Shaxsda psixik jarayonlar, holatlar va xususiyatlar rivojlanishi nima?",
+        "variantlar": {
+        "A": "psixik rivojlanish",
+        "B": "o`sish",
+        "C": "tarbiyalash",
+        "D": "yangilanish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ijtimoiy-tarixiy munosabatlar majmui nima?",
+        "variantlar": {
+        "A": "shaxs",
+        "B": "individ",
+        "C": "inson",
+        "D": "odam"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Shaxsni faoliyatga nima undaydi?",
+        "variantlar": {
+        "A": "motiv",
+        "B": "ehtiyoj",
+        "C": "maqsad",
+        "D": "faoliyat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tafakkur operatsiyalarga misol?",
+        "variantlar": {
+        "A": "taqqoslash",
+        "B": "esda saqlash",
+        "C": "unitish",
+        "D": "tanish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "O`qitish, tarbiya, sotsial muhit shaxs rivojlanishining qaysi faktorlariga kiradi?",
+        "variantlar": {
+        "A": "sotsial",
+        "B": "biologik",
+        "C": "muhit",
+        "D": "ta`lim"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Individual rivojlanish hamda moddalar almashinishi va qobiliyatlarning avloddan-avlodga o`tishi nima?",
+        "variantlar": {
+        "A": "irsiyat",
+        "B": "gen",
+        "C": "o`qitish",
+        "D": "tarbiya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixologiya fani qachon mustaqil fan sifatida ajralib chiqdi?",
+        "variantlar": {
+        "A": "1860 yilda",
+        "B": "1200 yilda",
+        "C": "1800 yilda",
+        "D": "1900 yilda"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ongimizning bir obektiga yo`naltirilishi va to`planishi nima?",
+        "variantlar": {
+        "A": "diqqat",
+        "B": "sezgi",
+        "C": "idrok",
+        "D": "xayol"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Inson hayvondan nimasi bilan farq qiladi?",
+        "variantlar": {
+        "A": "ongi bilan",
+        "B": "fikrlash",
+        "C": "faoliyati",
+        "D": "maqsadi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Fikrimizning tilda ifodalanishi nima?",
+        "variantlar": {
+        "A": "nutq",
+        "B": "til",
+        "C": "sezgi",
+        "D": "idrok"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixika taraqqiyoti nimadan boshlanadi?",
+        "variantlar": {
+        "A": "seskanuvchanlikdan",
+        "B": "sezgidan",
+        "C": "idrokdan",
+        "D": "diqqatdan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Biotik faktorlarga maxsus harakatlar bilan reaksiya qilish usullari?",
+        "variantlar": {
+        "A": "tropizm va tansislar",
+        "B": "senzitivlik",
+        "C": "afaziya",
+        "D": "allaneziya"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Hayvonlarda ta`sirlanishning yangi turi?",
+        "variantlar": {
+        "A": "sezuvchanlik",
+        "B": "seskanuvchanlik",
+        "C": "sezgilar",
+        "D": "xayol"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Muhitning ma`lum sharoitlarida reaksiya qilishning tug`ma murakkab formasi?",
+        "variantlar": {
+        "A": "instinkt",
+        "B": "aql",
+        "C": "fikrlash",
+        "D": "tasavvur"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Hayvonlarda harakatning individual o`zgaruvchan formalari?",
+        "variantlar": {
+        "A": "ko`nikma",
+        "B": "intellektual harakat",
+        "C": "malaka",
+        "D": "faoliyat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tobelik qiyofasi qaysi hayvonlarda bo`ladi?",
+        "variantlar": {
+        "A": "to`da bo`lib yashovchi",
+        "B": "yovvoyi",
+        "C": "xonaki",
+        "D": "yirtqich"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Inson mehnat faoliyatining psixologik xususiyatlarini, mehnatni ilmiy asosda tashkil qilishning psixologik tomonlarini o`rganadigan fan?",
+        "variantlar": {
+        "A": "mehnat psixologiyasi",
+        "B": "pedagogika",
+        "C": "geografiya",
+        "D": "mehnat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Sportchilar shaxsi va faoliyatining psixologik tomonlarini qaysi fan o`rganadi?",
+        "variantlar": {
+        "A": "sport psixologiyasi",
+        "B": "jismoniy tarbiya",
+        "C": "psixologiya",
+        "D": "pedagogika"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixik jarayon tushunchasi nimani anglatadi?",
+        "variantlar": {
+        "A": "o`zgaruvchanlikni",
+        "B": "rivojlanishni",
+        "C": "shakllanishni",
+        "D": "ko`payishni"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixik holat tushunchasi nimani anglatadi?",
+        "variantlar": {
+        "A": "turg`unlikni",
+        "B": "barqarorlikni",
+        "C": "mustaqillikni",
+        "D": "erkinlikni"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixik xususiyat tushunchasi nimani anglatadi?",
+        "variantlar": {
+        "A": "barqarorlikni",
+        "B": "o`zgarish",
+        "C": "o`sish",
+        "D": "rivojlanish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi prinsip obektiv metodning asosini tashkil qiladi?",
+        "variantlar": {
+        "A": "ong va faoliyat birligi",
+        "B": "determinizm",
+        "C": "tarixiylik",
+        "D": "dialektika"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Irsiyat qaysi faktorga kiradi?",
+        "variantlar": {
+        "A": "biologik",
+        "B": "ijtimoiy",
+        "C": "jismoniy",
+        "D": "tipologik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Psixika taraqqiyoti nimadan boshlanadi?",
+        "variantlar": {
+        "A": "seskanuvchanlikdan",
+        "B": "sezgidan",
+        "C": "idrokdan",
+        "D": "maqsaddan"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Insonni faoliyatga nima undaydi?",
+        "variantlar": {
+        "A": "motiv",
+        "B": "ehtiyoj",
+        "C": "maqsad",
+        "D": "vazifa"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Refleks so`zi qanday manoni beradi?",
+        "variantlar": {
+        "A": "aks ettirish",
+        "B": "sezish",
+        "C": "idrok",
+        "D": "fikrlash"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Miya ishining asosida nima yotadi?",
+        "variantlar": {
+        "A": "refleks",
+        "B": "sezgi",
+        "C": "idrok",
+        "D": "diqqat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Insonning muhit bilan aktiv munosabati?",
+        "variantlar": {
+        "A": "faoliyat",
+        "B": "muloqot",
+        "C": "diqqat",
+        "D": "tafakkur"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "U yoki bu harakat qilishni bajarishga turtki bo`ladigan psixik hodisalar?",
+        "variantlar": {
+        "A": "ehtiyoj",
+        "B": "faoliyat",
+        "C": "motivlar",
+        "D": "qiziqish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Idealistik psixologiya qaysi bir yagona metodni tavsiya etgan?",
+        "variantlar": {
+        "A": "introspeksiya",
+        "B": "test",
+        "C": "kuzatish",
+        "D": "eksperiment"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Bolalarda nutqning qaysi turi uchraydi?",
+        "variantlar": {
+        "A": "egosentrik",
+        "B": "dialogik",
+        "C": "tashqi",
+        "D": "monologik"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Individ sifatida dunyoga kelgan odam keyinchalik nimaga aylanadi?",
+        "variantlar": {
+        "A": "shaxsga",
+        "B": "insonga",
+        "C": "guruhga",
+        "D": "jamoaga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Shaxsning o`z qarashlari, prinsiplari, dunyoqarashlariga mos ravishda harakat qilishga undovchi anglanilgan ehtiyojlar sistemasi nima?",
+        "variantlar": {
+        "A": "e`tiqod",
+        "B": "imon",
+        "C": "ishonch",
+        "D": "motiv"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi konsepsiya shaxs rivojlanishida biologik faktorni asosiy deb hisoblaydi?",
+        "variantlar": {
+        "A": "biogenetik",
+        "B": "sotsiogenetik",
+        "C": "freydizm",
+        "D": "psixoanaliz"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Nerv jarayonlarining induksiyasi qonuni kim tomonidan kashf qilingan?",
+        "variantlar": {
+        "A": "Pavlov",
+        "B": "Leontev",
+        "C": "Sechenov",
+        "D": "Beruniy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Dominantlik prinsipi kim tomonidan ilgari surilgan?",
+        "variantlar": {
+        "A": "Uxtomskiy",
+        "B": "Rubinshteyn",
+        "C": "Forobiy",
+        "D": "Ushinskiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Qaysi konsepsiya shaxs rivojlanishida sotsial faktorlarni asosiy deb qaraydi?",
+        "variantlar": {
+        "A": "sotsiogenetik",
+        "B": "biogenetik",
+        "C": "genetik",
+        "D": "Freydizm"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Organizmga tug`ma ravishda berilgan reflekslar nima deb ataladi?",
+        "variantlar": {
+        "A": "shartsiz",
+        "B": "shartli",
+        "C": "tug`ma",
+        "D": "tabiiy"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Organizmga ta`sir qilishi mumkin bo`lgan har xil narsalarni I.P.Pavlov qanday atagan?",
+        "variantlar": {
+        "A": "qo`zg`atuvchi",
+        "B": "ta`sirlovchi",
+        "C": "stimul",
+        "D": "ehtiyoj"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ikkinchi signallar sistemasi kimlarga xos?",
+        "variantlar": {
+        "A": "insonga",
+        "B": "shaxsga",
+        "C": "individga",
+        "D": "odamga"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Markazga intiluvchi nervlar qanday ataladi?",
+        "variantlar": {
+        "A": "afferent",
+        "B": "efferent",
+        "C": "stimul",
+        "D": "qochuvchi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Markazdan qochuvchi nervlar qanday ataladi?",
+        "variantlar": {
+        "A": "efferent",
+        "B": "qochuvchi",
+        "C": "afferent",
+        "D": "aks etuvchi"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Tashqi muhitda bo`ladigan turli ta`sirlarni qabul qiluvchi nerv tolalari qanday ataladi?",
+        "variantlar": {
+        "A": "reseptor",
+        "B": "sezgi",
+        "C": "idrok",
+        "D": "afferent"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ijod tarzida namoyon bo`luvchi ma`lum faoliyatga taalluqli qobiliyat shakli?",
+        "variantlar": {
+        "A": "talant",
+        "B": "qobiliyat",
+        "C": "iqtidor",
+        "D": "layoqat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Iste`dodning oliy darajasi?",
+        "variantlar": {
+        "A": "geniallik",
+        "B": "talant",
+        "C": "qobiliyat",
+        "D": "layoqat"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Insonning to`siqlarni yengib, o`z faoliyatini ongli boshqarish qobiliyati?",
+        "variantlar": {
+        "A": "iroda",
+        "B": "motiv",
+        "C": "diqqat",
+        "D": "tafakkur"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Borliqdagi predmet va hodisalarning umumiy, biroq muhim xususiyatlarining aks etishi?",
+        "variantlar": {
+        "A": "tushuncha",
+        "B": "hukm",
+        "C": "xulosa",
+        "D": "tasavvur"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Predmet, hodisa yoki tushunchani fikran qismlarga ajratish va uning ayrim qism, belgi yoki xususiyatlarini ajratib ko`rsatish operatsiyasi?",
+        "variantlar": {
+        "A": "analiz",
+        "B": "sintez",
+        "C": "taqqoslash",
+        "D": "soddalashtirish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Predmetlar yoki borliq hodisalari o`rtasidagi o`xshashlik va farqni aniqlash operatsiyasi?",
+        "variantlar": {
+        "A": "taqqoslash",
+        "B": "analiz",
+        "C": "sintez",
+        "D": "solishtirish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Umumiyroq bo`lgan tushunchalardan deduksiya bilan bog`liq bo`lgan xususiyroq tushunchalarga fikran o`tish operatsiyasi?",
+        "variantlar": {
+        "A": "konkretlashtirish",
+        "B": "sintez",
+        "C": "taqqoslash",
+        "D": "umumlashtirish"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Voqelikdagi narsa va hodisalarning muhim belgi va xususiyatlarini so`z bilan ifodalashdan iborat tafakkur usuli?",
+        "variantlar": {
+        "A": "tushuncha",
+        "B": "hukm",
+        "C": "xulosa chiqarish",
+        "D": "tasavvur"
+        },
+        "javob": "A"
+    },
+    {
+        "savol": "Ichki va tashqi to`siqlarni yengish bilan bog`liq faoliyat bajarishga yordam beradigan ruhiy holat?",
+        "variantlar": {
+        "A": "iroda",
+        "B": "hissiyot",
+        "C": "emotsiya",
+        "D": "diqqat"
+        },
+        "javob": "A"
+    }
+    ]
+}
